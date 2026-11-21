@@ -1,0 +1,401 @@
+{
+  "dataset_name": "Occupation year analysis",
+  "rows": 20216,
+  "columns": 18,
+  "year_min": 1999,
+  "year_max": 2025,
+  "years_covered": 27,
+  "total_missing_values": 39116,
+  "missing_cells_pct": 10.7495,
+  "exact_duplicate_rows": 0,
+  "duplicate_year_occ_rows": null,
+  "duplicate_year_soc_rows": 0,
+  "soc_missing": 0,
+  "soc_missing_pct": 0.0,
+  "invalid_soc_format": 0,
+  "empty_soc_values": 0,
+  "invalid_occ_format": null,
+  "exact_soc_matches": null,
+  "onet_feature_columns": 12,
+  "onet_matched_rows": 17219,
+  "onet_matched_pct": 85.1751,
+  "acs_feature_columns": 0,
+  "acs_empty_columns": 0,
+  "acs_populated_columns": 0,
+  "acs_populated_cells": 0,
+  "acs_variable_coverage_pct": 0.0,
+  "acs_constant_populated_columns": 0,
+  "by_year": [
+    {
+      "year": 1999,
+      "rows": 658,
+      "soc_matched": 658,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 563,
+      "onet_coverage_pct": 85.56
+    },
+    {
+      "year": 2000,
+      "rows": 688,
+      "soc_matched": 688,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 585,
+      "onet_coverage_pct": 85.03
+    },
+    {
+      "year": 2001,
+      "rows": 689,
+      "soc_matched": 689,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 587,
+      "onet_coverage_pct": 85.2
+    },
+    {
+      "year": 2002,
+      "rows": 674,
+      "soc_matched": 674,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 573,
+      "onet_coverage_pct": 85.01
+    },
+    {
+      "year": 2003,
+      "rows": 676,
+      "soc_matched": 676,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 577,
+      "onet_coverage_pct": 85.36
+    },
+    {
+      "year": 2004,
+      "rows": 764,
+      "soc_matched": 764,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 615,
+      "onet_coverage_pct": 80.5
+    },
+    {
+      "year": 2005,
+      "rows": 753,
+      "soc_matched": 753,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 608,
+      "onet_coverage_pct": 80.74
+    },
+    {
+      "year": 2006,
+      "rows": 752,
+      "soc_matched": 752,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 610,
+      "onet_coverage_pct": 81.12
+    },
+    {
+      "year": 2007,
+      "rows": 772,
+      "soc_matched": 772,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 623,
+      "onet_coverage_pct": 80.7
+    },
+    {
+      "year": 2008,
+      "rows": 755,
+      "soc_matched": 755,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 609,
+      "onet_coverage_pct": 80.66
+    },
+    {
+      "year": 2009,
+      "rows": 764,
+      "soc_matched": 764,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 616,
+      "onet_coverage_pct": 80.63
+    },
+    {
+      "year": 2010,
+      "rows": 761,
+      "soc_matched": 761,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 633,
+      "onet_coverage_pct": 83.18
+    },
+    {
+      "year": 2011,
+      "rows": 759,
+      "soc_matched": 759,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 631,
+      "onet_coverage_pct": 83.14
+    },
+    {
+      "year": 2012,
+      "rows": 776,
+      "soc_matched": 776,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 647,
+      "onet_coverage_pct": 83.38
+    },
+    {
+      "year": 2013,
+      "rows": 784,
+      "soc_matched": 784,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 657,
+      "onet_coverage_pct": 83.8
+    },
+    {
+      "year": 2014,
+      "rows": 784,
+      "soc_matched": 784,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 654,
+      "onet_coverage_pct": 83.42
+    },
+    {
+      "year": 2015,
+      "rows": 778,
+      "soc_matched": 778,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 651,
+      "onet_coverage_pct": 83.68
+    },
+    {
+      "year": 2016,
+      "rows": 781,
+      "soc_matched": 781,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 651,
+      "onet_coverage_pct": 83.35
+    },
+    {
+      "year": 2017,
+      "rows": 771,
+      "soc_matched": 771,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 642,
+      "onet_coverage_pct": 83.27
+    },
+    {
+      "year": 2018,
+      "rows": 759,
+      "soc_matched": 759,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 631,
+      "onet_coverage_pct": 83.14
+    },
+    {
+      "year": 2019,
+      "rows": 751,
+      "soc_matched": 751,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 676,
+      "onet_coverage_pct": 90.01
+    },
+    {
+      "year": 2020,
+      "rows": 752,
+      "soc_matched": 752,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 678,
+      "onet_coverage_pct": 90.16
+    },
+    {
+      "year": 2021,
+      "rows": 774,
+      "soc_matched": 774,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 712,
+      "onet_coverage_pct": 91.99
+    },
+    {
+      "year": 2022,
+      "rows": 765,
+      "soc_matched": 765,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 702,
+      "onet_coverage_pct": 91.76
+    },
+    {
+      "year": 2023,
+      "rows": 760,
+      "soc_matched": 760,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 696,
+      "onet_coverage_pct": 91.58
+    },
+    {
+      "year": 2024,
+      "rows": 757,
+      "soc_matched": 757,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 694,
+      "onet_coverage_pct": 91.68
+    },
+    {
+      "year": 2025,
+      "rows": 759,
+      "soc_matched": 759,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 698,
+      "onet_coverage_pct": 91.96
+    }
+  ],
+  "column_quality": [
+    {
+      "column": "year",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "populated": 20216,
+      "unique_non_null": 27
+    },
+    {
+      "column": "soc_code",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "populated": 20216,
+      "unique_non_null": 1021
+    },
+    {
+      "column": "occupation_title",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "populated": 20216,
+      "unique_non_null": 981
+    },
+    {
+      "column": "employment",
+      "missing": 915,
+      "missing_pct": 4.5261,
+      "populated": 19301,
+      "unique_non_null": 3310
+    },
+    {
+      "column": "mean_wage",
+      "missing": 239,
+      "missing_pct": 1.1822,
+      "populated": 19977,
+      "unique_non_null": 8069
+    },
+    {
+      "column": "median_wage",
+      "missing": 401,
+      "missing_pct": 1.9836,
+      "populated": 19815,
+      "unique_non_null": 7669
+    },
+    {
+      "column": "onet_essential_skills_importance_mean",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 461
+    },
+    {
+      "column": "onet_essential_skills_level_mean",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 606
+    },
+    {
+      "column": "onet_knowledge_importance_mean",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 698
+    },
+    {
+      "column": "onet_knowledge_level_mean",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 760
+    },
+    {
+      "column": "onet_work_activities_importance_mean",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 719
+    },
+    {
+      "column": "onet_work_activities_level_mean",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 763
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_a_reading_comprehension__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 73
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_c_writing__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 78
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_a_critical_thinking__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 69
+    },
+    {
+      "column": "onet_knowledge__2_c_3_a_computers_and_electronics__lv",
+      "missing": 3774,
+      "missing_pct": 18.6684,
+      "populated": 16442,
+      "unique_non_null": 377
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_4_analyzing_data_or_information__lv",
+      "missing": 3246,
+      "missing_pct": 16.0566,
+      "populated": 16970,
+      "unique_non_null": 419
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_1_working_with_computers__lv",
+      "missing": 3533,
+      "missing_pct": 17.4763,
+      "populated": 16683,
+      "unique_non_null": 373
+    }
+  ]
+}

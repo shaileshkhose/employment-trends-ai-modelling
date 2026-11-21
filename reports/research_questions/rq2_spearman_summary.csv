@@ -1,0 +1,9 @@
+feature,conceptual_group,scale,n,spearman_rho,p_value,interpretation
+onet_essential_skills__2_a_2_b_active_learning__lv,Cognitive abilities,Level,531,0.36548180116009943,3.173754578634897e-18,Association; not causal evidence
+onet_essential_skills__2_a_2_a_critical_thinking__lv,Cognitive abilities,Level,531,0.3521852905660395,5.962854388018044e-17,Association; not causal evidence
+onet_essential_skills__2_a_1_c_writing__lv,Cognitive abilities,Level,531,0.3301359897726678,5.739022337965023e-15,Association; not causal evidence
+onet_essential_skills__2_a_1_a_reading_comprehension__lv,Cognitive abilities,Level,531,0.3051465847667522,6.614551055744147e-13,Association; not causal evidence
+onet_work_activities__4_a_2_b_1_making_decisions_and_solving_problems__lv,Problem solving,Level,529,0.25609508759087485,2.284033726564018e-09,Association; not causal evidence
+onet_work_activities__4_a_2_a_4_analyzing_data_or_information__lv,Computer and information-processing activities,Level,523,0.22821552312600574,1.3174349723117156e-07,Association; not causal evidence
+onet_essential_skills__2_a_1_e_mathematics__lv,Cognitive abilities,Level,528,0.17680524242559598,4.402478029681842e-05,Association; not causal evidence
+onet_work_activities__4_a_3_b_1_working_with_computers__lv,Computer and information-processing activities,Level,514,0.1508371477291952,0.0006012745076473631,Association; not causal evidence

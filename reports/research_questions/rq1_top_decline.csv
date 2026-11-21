@@ -1,0 +1,11 @@
+soc_code,occupation_title,observed_years,first_year,last_year,year_span,coverage_ratio,first_employment,last_employment,cagr,cagr_pct,trend_ready,latest_title
+51-9151,Photographic Process Workers and Processing Machine Operators,13,2010,2023,13,0.9285714285714286,3040.0,40.0,-0.2833253692158249,-28.33253692158249,1,Photographic Process Workers and Processing Machine Operators
+51-7032,"Patternmakers, Wood",10,1999,2011,12,0.7692307692307693,900.0,80.0,-0.1826577359925631,-18.26577359925632,1,"Patternmakers, Wood"
+47-5081,Helpers--Extraction Workers,22,1999,2020,21,1.0,5920.0,100.0,-0.1766135263636395,-17.661352636363958,1,Helpers--Extraction Workers
+43-2021,Telephone Operators,23,1999,2023,24,0.92,2570.0,40.0,-0.1592401716834106,-15.924017168341065,1,Telephone Operators
+51-2091,Fiberglass Laminators and Fabricators,16,1999,2018,19,0.8,3640.0,140.0,-0.1575818435543191,-15.758184355431917,1,Fiberglass Laminators and Fabricators
+51-4199,"Metal Workers and Plastic Workers, All Other",22,2004,2025,21,1.0,6220.0,170.0,-0.1575285962440414,-15.752859624404149,1,"Metal Workers and Plastic Workers, All Other"
+53-4099,"Rail Transportation Workers, All Other",13,2004,2019,15,0.8125,1040.0,80.0,-0.1571755810153131,-15.717558101531315,1,"Rail Transportation Workers, All Other"
+53-7199,"Material Moving Workers, All Other",19,2005,2025,20,0.9047619047619048,3020.0,110.0,-0.1526374088667927,-15.263740886679278,1,"Material Moving Workers, All Other"
+51-4194,"Tool Grinders, Filers, and Sharpeners",22,1999,2022,23,0.9166666666666666,1720.0,40.0,-0.1508593490742434,-15.085934907424347,1,"Tool Grinders, Filers, and Sharpeners"
+39-9099,"Personal Care and Service Workers, All Other",20,2004,2025,21,0.9090909090909092,7620.0,270.0,-0.1470487141856196,-14.70487141856196,1,"Personal Care and Service Workers, All Other"

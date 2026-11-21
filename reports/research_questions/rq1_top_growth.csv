@@ -1,0 +1,11 @@
+soc_code,occupation_title,observed_years,first_year,last_year,year_span,coverage_ratio,first_employment,last_employment,cagr,cagr_pct,trend_ready,latest_title
+39-6032,"Transportation attendants, except flight attendants and baggage porters",11,1999,2009,10,1.0,420.0,2700.0,0.2045128773767841,20.451287737678413,1,"Transportation attendants, except flight attendants and baggage porters"
+29-2092,Hearing Aid Specialists,13,2013,2025,12,1.0,80.0,360.0,0.1335335431407953,13.353354314079535,1,Hearing Aid Specialists
+13-1131,Fundraisers,14,2012,2025,13,1.0,930.0,4470.0,0.1283609406383745,12.836094063837455,1,Fundraisers
+31-9011,Massage Therapists,26,1999,2025,26,0.9629629629629628,230.0,4950.0,0.1252901411392863,12.52901411392864,1,Massage Therapists
+15-1032,"Computer software engineers, systems software",11,1999,2009,10,1.0,5330.0,17290.0,0.1248815105476084,12.488151054760843,1,"Computer software engineers, systems software"
+29-2057,Ophthalmic Medical Technicians,14,2012,2025,13,1.0,710.0,3250.0,0.1241319944144454,12.413199441444544,1,Ophthalmic Medical Technicians
+19-3021,Market research analysts,11,1999,2009,10,1.0,4400.0,14060.0,0.1231900937076972,12.319009370769727,1,Market research analysts
+29-1011,Chiropractors,26,1999,2025,26,0.9629629629629628,130.0,2190.0,0.1147387708665319,11.473877086653196,1,Chiropractors
+39-6012,Concierges,26,1999,2025,26,0.9629629629629628,90.0,1460.0,0.1131218444135002,11.312184441350029,1,Concierges
+13-1081,Logisticians,22,2004,2025,21,1.0,1530.0,14170.0,0.111814428293687,11.181442829368704,1,Logisticians

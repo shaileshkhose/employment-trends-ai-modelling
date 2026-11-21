@@ -1,0 +1,13 @@
+Submit a draft version of your project. The expectation is as follows
+
+1. The exploratory study with the data is almost complete
+
+2. Provides motivation for using data to analyze, clearly describes the source of data as well as the quality of data
+
+3. Added some interesting plots and their explanations
+
+4. Outlined what would be done in the final project. The graduate groups may need to propose some models to fit or a dashboard to be built. 
+
+5. Since it is a draft, your final format may be incomplete and some analysis may be incomplete.
+
+6. The draft project should be reproducible. Submit Rmd with data (if less than 10MB) along the pdf file.

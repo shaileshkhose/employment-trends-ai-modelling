@@ -1,0 +1,22 @@
+year,geography,variable,table_id,category,label,measure,value,numeric_value,source_file
+2024,Illinois,total_population,ACSDP5Y2024,Illinois,Total population,estimate,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,male_population,ACSDP5Y2024,Illinois,Male,estimate,"6,272,480",6272480.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,female_population,ACSDP5Y2024,Illinois,Female,estimate,"6,422,318",6422318.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,median_age,ACSDP5Y2024,Illinois,Median age (years),estimate,39.0,39.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,under_18_population,ACSDP5Y2024,Illinois,Under 18 years,estimate,"2,773,339",2773339.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,population_18_plus,ACSDP5Y2024,Illinois,18 years and over,estimate,"9,921,459",9921459.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,population_65_plus,ACSDP5Y2024,Illinois,65 years and over,estimate,"2,156,214",2156214.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,white_alone_population,ACSDP5Y2024,Illinois,White alone,estimate,"7,370,665",7370665.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,black_african_american_population,ACSDP5Y2024,Illinois,Black or African American,estimate,"1,723,233",1723233.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,asian_population,ACSDP5Y2024,Illinois,Asian,estimate,"762,007",762007.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,hispanic_latino_population,ACSDP5Y2024,Illinois,Hispanic or Latino (of any race),estimate,"2,387,049",2387049.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,total_housing_units,ACSDP5Y2024,Illinois,Total housing units,estimate,"5,457,452",5457452.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,households,ACSST5Y2024,Number,Households,estimate,"5,036,449",5036449.0,Median Income.xlsx
+2024,Illinois,median_household_income,ACSST5Y2024,Median income (dollars),Households,estimate,"83,390",83390.0,Median Income.xlsx
+2024,Illinois,mean_household_income,ACSST5Y2024,Mean income (dollars),All households,estimate,"115,638",115638.0,Mean Income.xlsx
+2024,Illinois,population_25_plus,ACSST5Y2024,Total,Population 25 years and over,estimate,"8,767,004",8767004.0,Education Info.xlsx
+2024,Illinois,education_less_than_9th_grade_pct,ACSST5Y2024,Percent,Less than 9th grade,estimate,4.6%,4.6,Education Info.xlsx
+2024,Illinois,education_9th_to_12th_no_diploma_pct,ACSST5Y2024,Percent,"9th to 12th grade, no diploma",estimate,5.0%,5.0,Education Info.xlsx
+2024,Illinois,education_high_school_pct,ACSST5Y2024,Percent,High school graduate (includes equivalency),estimate,34.2%,34.2,Education Info.xlsx
+2024,Illinois,education_some_college_associate_pct,ACSST5Y2024,Percent,Some college or associate's degree,estimate,39.1%,39.1,Education Info.xlsx
+2024,Illinois,education_bachelors_or_higher_pct,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,16.0%,16.0,Education Info.xlsx

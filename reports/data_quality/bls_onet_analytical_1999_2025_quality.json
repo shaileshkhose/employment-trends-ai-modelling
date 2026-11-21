@@ -1,0 +1,1584 @@
+{
+  "dataset_name": "BLS O*NET analytical 1999 2025",
+  "rows": 20216,
+  "columns": 187,
+  "year_min": 1999,
+  "year_max": 2025,
+  "years_covered": 27,
+  "total_missing_values": 715356,
+  "missing_cells_pct": 18.9228,
+  "exact_duplicate_rows": 0,
+  "duplicate_year_occ_rows": 0,
+  "duplicate_year_soc_rows": 0,
+  "soc_missing": 0,
+  "soc_missing_pct": 0.0,
+  "invalid_soc_format": 0,
+  "empty_soc_values": 0,
+  "invalid_occ_format": 0,
+  "exact_soc_matches": 20216,
+  "onet_feature_columns": 176,
+  "onet_matched_rows": 17219,
+  "onet_matched_pct": 85.1751,
+  "acs_feature_columns": 0,
+  "acs_empty_columns": 0,
+  "acs_populated_columns": 0,
+  "acs_populated_cells": 0,
+  "acs_variable_coverage_pct": 0.0,
+  "acs_constant_populated_columns": 0,
+  "by_year": [
+    {
+      "year": 1999,
+      "rows": 658,
+      "soc_matched": 658,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 563,
+      "onet_coverage_pct": 85.56
+    },
+    {
+      "year": 2000,
+      "rows": 688,
+      "soc_matched": 688,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 585,
+      "onet_coverage_pct": 85.03
+    },
+    {
+      "year": 2001,
+      "rows": 689,
+      "soc_matched": 689,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 587,
+      "onet_coverage_pct": 85.2
+    },
+    {
+      "year": 2002,
+      "rows": 674,
+      "soc_matched": 674,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 573,
+      "onet_coverage_pct": 85.01
+    },
+    {
+      "year": 2003,
+      "rows": 676,
+      "soc_matched": 676,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 577,
+      "onet_coverage_pct": 85.36
+    },
+    {
+      "year": 2004,
+      "rows": 764,
+      "soc_matched": 764,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 615,
+      "onet_coverage_pct": 80.5
+    },
+    {
+      "year": 2005,
+      "rows": 753,
+      "soc_matched": 753,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 608,
+      "onet_coverage_pct": 80.74
+    },
+    {
+      "year": 2006,
+      "rows": 752,
+      "soc_matched": 752,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 610,
+      "onet_coverage_pct": 81.12
+    },
+    {
+      "year": 2007,
+      "rows": 772,
+      "soc_matched": 772,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 623,
+      "onet_coverage_pct": 80.7
+    },
+    {
+      "year": 2008,
+      "rows": 755,
+      "soc_matched": 755,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 609,
+      "onet_coverage_pct": 80.66
+    },
+    {
+      "year": 2009,
+      "rows": 764,
+      "soc_matched": 764,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 616,
+      "onet_coverage_pct": 80.63
+    },
+    {
+      "year": 2010,
+      "rows": 761,
+      "soc_matched": 761,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 633,
+      "onet_coverage_pct": 83.18
+    },
+    {
+      "year": 2011,
+      "rows": 759,
+      "soc_matched": 759,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 631,
+      "onet_coverage_pct": 83.14
+    },
+    {
+      "year": 2012,
+      "rows": 776,
+      "soc_matched": 776,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 647,
+      "onet_coverage_pct": 83.38
+    },
+    {
+      "year": 2013,
+      "rows": 784,
+      "soc_matched": 784,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 657,
+      "onet_coverage_pct": 83.8
+    },
+    {
+      "year": 2014,
+      "rows": 784,
+      "soc_matched": 784,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 654,
+      "onet_coverage_pct": 83.42
+    },
+    {
+      "year": 2015,
+      "rows": 778,
+      "soc_matched": 778,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 651,
+      "onet_coverage_pct": 83.68
+    },
+    {
+      "year": 2016,
+      "rows": 781,
+      "soc_matched": 781,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 651,
+      "onet_coverage_pct": 83.35
+    },
+    {
+      "year": 2017,
+      "rows": 771,
+      "soc_matched": 771,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 642,
+      "onet_coverage_pct": 83.27
+    },
+    {
+      "year": 2018,
+      "rows": 759,
+      "soc_matched": 759,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 631,
+      "onet_coverage_pct": 83.14
+    },
+    {
+      "year": 2019,
+      "rows": 751,
+      "soc_matched": 751,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 676,
+      "onet_coverage_pct": 90.01
+    },
+    {
+      "year": 2020,
+      "rows": 752,
+      "soc_matched": 752,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 678,
+      "onet_coverage_pct": 90.16
+    },
+    {
+      "year": 2021,
+      "rows": 774,
+      "soc_matched": 774,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 712,
+      "onet_coverage_pct": 91.99
+    },
+    {
+      "year": 2022,
+      "rows": 765,
+      "soc_matched": 765,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 702,
+      "onet_coverage_pct": 91.76
+    },
+    {
+      "year": 2023,
+      "rows": 760,
+      "soc_matched": 760,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 696,
+      "onet_coverage_pct": 91.58
+    },
+    {
+      "year": 2024,
+      "rows": 757,
+      "soc_matched": 757,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 694,
+      "onet_coverage_pct": 91.68
+    },
+    {
+      "year": 2025,
+      "rows": 759,
+      "soc_matched": 759,
+      "soc_missing": 0,
+      "soc_missing_pct": 0.0,
+      "onet_matched": 698,
+      "onet_coverage_pct": 91.96
+    }
+  ],
+  "column_quality": [
+    {
+      "column": "year",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "populated": 20216,
+      "unique_non_null": 27
+    },
+    {
+      "column": "occ_code",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "populated": 20216,
+      "unique_non_null": 1021
+    },
+    {
+      "column": "occ_title",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "populated": 20216,
+      "unique_non_null": 1816
+    },
+    {
+      "column": "tot_emp",
+      "missing": 915,
+      "missing_pct": 4.5261,
+      "populated": 19301,
+      "unique_non_null": 3310
+    },
+    {
+      "column": "a_mean",
+      "missing": 239,
+      "missing_pct": 1.1822,
+      "populated": 19977,
+      "unique_non_null": 8069
+    },
+    {
+      "column": "a_median",
+      "missing": 401,
+      "missing_pct": 1.9836,
+      "populated": 19815,
+      "unique_non_null": 7669
+    },
+    {
+      "column": "total_emp",
+      "missing": 915,
+      "missing_pct": 4.5261,
+      "populated": 19301,
+      "unique_non_null": 3310
+    },
+    {
+      "column": "source_file",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "populated": 20216,
+      "unique_non_null": 27
+    },
+    {
+      "column": "soc_code",
+      "missing": 0,
+      "missing_pct": 0.0,
+      "populated": 20216,
+      "unique_non_null": 1021
+    },
+    {
+      "column": "onet_profile_count",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 9
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_a_reading_comprehension__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 62
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_a_reading_comprehension__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 73
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_b_active_listening__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 57
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_b_active_listening__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 65
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_c_writing__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 60
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_c_writing__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 78
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_d_speaking__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 54
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_d_speaking__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 64
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_e_mathematics__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 72
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_e_mathematics__lv",
+      "missing": 3094,
+      "missing_pct": 15.3047,
+      "populated": 17122,
+      "unique_non_null": 85
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_f_science__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 70
+    },
+    {
+      "column": "onet_essential_skills__2_a_1_f_science__lv",
+      "missing": 9278,
+      "missing_pct": 45.8943,
+      "populated": 10938,
+      "unique_non_null": 77
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_a_critical_thinking__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 54
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_a_critical_thinking__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 69
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_b_active_learning__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 63
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_b_active_learning__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 71
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_c_learning_strategies__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 64
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_c_learning_strategies__lv",
+      "missing": 3020,
+      "missing_pct": 14.9387,
+      "populated": 17196,
+      "unique_non_null": 74
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_d_monitoring__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 55
+    },
+    {
+      "column": "onet_essential_skills__2_a_2_d_monitoring__lv",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 65
+    },
+    {
+      "column": "onet_essential_skills_importance_mean",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 461
+    },
+    {
+      "column": "onet_essential_skills_level_mean",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 606
+    },
+    {
+      "column": "onet_knowledge__2_c_10_transportation__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 285
+    },
+    {
+      "column": "onet_knowledge__2_c_10_transportation__lv",
+      "missing": 5814,
+      "missing_pct": 28.7594,
+      "populated": 14402,
+      "unique_non_null": 299
+    },
+    {
+      "column": "onet_knowledge__2_c_1_a_administration_and_management__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 271
+    },
+    {
+      "column": "onet_knowledge__2_c_1_a_administration_and_management__lv",
+      "missing": 3182,
+      "missing_pct": 15.74,
+      "populated": 17034,
+      "unique_non_null": 346
+    },
+    {
+      "column": "onet_knowledge__2_c_1_b_administrative__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 297
+    },
+    {
+      "column": "onet_knowledge__2_c_1_b_administrative__lv",
+      "missing": 3932,
+      "missing_pct": 19.4499,
+      "populated": 16284,
+      "unique_non_null": 389
+    },
+    {
+      "column": "onet_knowledge__2_c_1_c_economics_and_accounting__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 271
+    },
+    {
+      "column": "onet_knowledge__2_c_1_c_economics_and_accounting__lv",
+      "missing": 6145,
+      "missing_pct": 30.3967,
+      "populated": 14071,
+      "unique_non_null": 317
+    },
+    {
+      "column": "onet_knowledge__2_c_1_d_sales_and_marketing__im",
+      "missing": 3029,
+      "missing_pct": 14.9832,
+      "populated": 17187,
+      "unique_non_null": 300
+    },
+    {
+      "column": "onet_knowledge__2_c_1_d_sales_and_marketing__lv",
+      "missing": 6429,
+      "missing_pct": 31.8015,
+      "populated": 13787,
+      "unique_non_null": 336
+    },
+    {
+      "column": "onet_knowledge__2_c_1_e_customer_and_personal_service__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 321
+    },
+    {
+      "column": "onet_knowledge__2_c_1_e_customer_and_personal_service__lv",
+      "missing": 3403,
+      "missing_pct": 16.8332,
+      "populated": 16813,
+      "unique_non_null": 405
+    },
+    {
+      "column": "onet_knowledge__2_c_1_f_personnel_and_human_resources__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 263
+    },
+    {
+      "column": "onet_knowledge__2_c_1_f_personnel_and_human_resources__lv",
+      "missing": 3966,
+      "missing_pct": 19.6181,
+      "populated": 16250,
+      "unique_non_null": 357
+    },
+    {
+      "column": "onet_knowledge__2_c_2_a_production_and_processing__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 332
+    },
+    {
+      "column": "onet_knowledge__2_c_2_a_production_and_processing__lv",
+      "missing": 4881,
+      "missing_pct": 24.1442,
+      "populated": 15335,
+      "unique_non_null": 362
+    },
+    {
+      "column": "onet_knowledge__2_c_2_b_food_production__im",
+      "missing": 3304,
+      "missing_pct": 16.3435,
+      "populated": 16912,
+      "unique_non_null": 189
+    },
+    {
+      "column": "onet_knowledge__2_c_2_b_food_production__lv",
+      "missing": 16596,
+      "missing_pct": 82.0934,
+      "populated": 3620,
+      "unique_non_null": 128
+    },
+    {
+      "column": "onet_knowledge__2_c_3_a_computers_and_electronics__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 319
+    },
+    {
+      "column": "onet_knowledge__2_c_3_a_computers_and_electronics__lv",
+      "missing": 3774,
+      "missing_pct": 18.6684,
+      "populated": 16442,
+      "unique_non_null": 377
+    },
+    {
+      "column": "onet_knowledge__2_c_3_b_engineering_and_technology__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 318
+    },
+    {
+      "column": "onet_knowledge__2_c_3_b_engineering_and_technology__lv",
+      "missing": 6614,
+      "missing_pct": 32.7167,
+      "populated": 13602,
+      "unique_non_null": 362
+    },
+    {
+      "column": "onet_knowledge__2_c_3_c_design__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 313
+    },
+    {
+      "column": "onet_knowledge__2_c_3_c_design__lv",
+      "missing": 7683,
+      "missing_pct": 38.0046,
+      "populated": 12533,
+      "unique_non_null": 323
+    },
+    {
+      "column": "onet_knowledge__2_c_3_d_building_and_construction__im",
+      "missing": 3056,
+      "missing_pct": 15.1167,
+      "populated": 17160,
+      "unique_non_null": 268
+    },
+    {
+      "column": "onet_knowledge__2_c_3_d_building_and_construction__lv",
+      "missing": 11373,
+      "missing_pct": 56.2574,
+      "populated": 8843,
+      "unique_non_null": 261
+    },
+    {
+      "column": "onet_knowledge__2_c_3_e_mechanical__im",
+      "missing": 3029,
+      "missing_pct": 14.9832,
+      "populated": 17187,
+      "unique_non_null": 350
+    },
+    {
+      "column": "onet_knowledge__2_c_3_e_mechanical__lv",
+      "missing": 6644,
+      "missing_pct": 32.8651,
+      "populated": 13572,
+      "unique_non_null": 370
+    },
+    {
+      "column": "onet_knowledge__2_c_4_a_mathematics__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 294
+    },
+    {
+      "column": "onet_knowledge__2_c_4_a_mathematics__lv",
+      "missing": 3204,
+      "missing_pct": 15.8488,
+      "populated": 17012,
+      "unique_non_null": 381
+    },
+    {
+      "column": "onet_knowledge__2_c_4_b_physics__im",
+      "missing": 3081,
+      "missing_pct": 15.2404,
+      "populated": 17135,
+      "unique_non_null": 276
+    },
+    {
+      "column": "onet_knowledge__2_c_4_b_physics__lv",
+      "missing": 8338,
+      "missing_pct": 41.2446,
+      "populated": 11878,
+      "unique_non_null": 313
+    },
+    {
+      "column": "onet_knowledge__2_c_4_c_chemistry__im",
+      "missing": 3029,
+      "missing_pct": 14.9832,
+      "populated": 17187,
+      "unique_non_null": 284
+    },
+    {
+      "column": "onet_knowledge__2_c_4_c_chemistry__lv",
+      "missing": 7840,
+      "missing_pct": 38.7812,
+      "populated": 12376,
+      "unique_non_null": 334
+    },
+    {
+      "column": "onet_knowledge__2_c_4_d_biology__im",
+      "missing": 3160,
+      "missing_pct": 15.6312,
+      "populated": 17056,
+      "unique_non_null": 266
+    },
+    {
+      "column": "onet_knowledge__2_c_4_d_biology__lv",
+      "missing": 12082,
+      "missing_pct": 59.7645,
+      "populated": 8134,
+      "unique_non_null": 257
+    },
+    {
+      "column": "onet_knowledge__2_c_4_e_psychology__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 312
+    },
+    {
+      "column": "onet_knowledge__2_c_4_e_psychology__lv",
+      "missing": 5370,
+      "missing_pct": 26.5631,
+      "populated": 14846,
+      "unique_non_null": 393
+    },
+    {
+      "column": "onet_knowledge__2_c_4_f_sociology_and_anthropology__im",
+      "missing": 3005,
+      "missing_pct": 14.8645,
+      "populated": 17211,
+      "unique_non_null": 275
+    },
+    {
+      "column": "onet_knowledge__2_c_4_f_sociology_and_anthropology__lv",
+      "missing": 8691,
+      "missing_pct": 42.9907,
+      "populated": 11525,
+      "unique_non_null": 306
+    },
+    {
+      "column": "onet_knowledge__2_c_4_g_geography__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 250
+    },
+    {
+      "column": "onet_knowledge__2_c_4_g_geography__lv",
+      "missing": 8427,
+      "missing_pct": 41.6848,
+      "populated": 11789,
+      "unique_non_null": 303
+    },
+    {
+      "column": "onet_knowledge__2_c_5_a_medicine_and_dentistry__im",
+      "missing": 3061,
+      "missing_pct": 15.1415,
+      "populated": 17155,
+      "unique_non_null": 246
+    },
+    {
+      "column": "onet_knowledge__2_c_5_a_medicine_and_dentistry__lv",
+      "missing": 11170,
+      "missing_pct": 55.2533,
+      "populated": 9046,
+      "unique_non_null": 254
+    },
+    {
+      "column": "onet_knowledge__2_c_5_b_therapy_and_counseling__im",
+      "missing": 3028,
+      "missing_pct": 14.9782,
+      "populated": 17188,
+      "unique_non_null": 266
+    },
+    {
+      "column": "onet_knowledge__2_c_5_b_therapy_and_counseling__lv",
+      "missing": 10398,
+      "missing_pct": 51.4345,
+      "populated": 9818,
+      "unique_non_null": 285
+    },
+    {
+      "column": "onet_knowledge__2_c_6_education_and_training__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 294
+    },
+    {
+      "column": "onet_knowledge__2_c_6_education_and_training__lv",
+      "missing": 3128,
+      "missing_pct": 15.4729,
+      "populated": 17088,
+      "unique_non_null": 376
+    },
+    {
+      "column": "onet_knowledge__2_c_7_a_english_language__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 273
+    },
+    {
+      "column": "onet_knowledge__2_c_7_a_english_language__lv",
+      "missing": 3055,
+      "missing_pct": 15.1118,
+      "populated": 17161,
+      "unique_non_null": 375
+    },
+    {
+      "column": "onet_knowledge__2_c_7_b_foreign_language__im",
+      "missing": 3032,
+      "missing_pct": 14.998,
+      "populated": 17184,
+      "unique_non_null": 191
+    },
+    {
+      "column": "onet_knowledge__2_c_7_b_foreign_language__lv",
+      "missing": 8591,
+      "missing_pct": 42.496,
+      "populated": 11625,
+      "unique_non_null": 237
+    },
+    {
+      "column": "onet_knowledge__2_c_7_c_fine_arts__im",
+      "missing": 3349,
+      "missing_pct": 16.5661,
+      "populated": 16867,
+      "unique_non_null": 184
+    },
+    {
+      "column": "onet_knowledge__2_c_7_c_fine_arts__lv",
+      "missing": 16471,
+      "missing_pct": 81.4751,
+      "populated": 3745,
+      "unique_non_null": 130
+    },
+    {
+      "column": "onet_knowledge__2_c_7_d_history_and_archeology__im",
+      "missing": 3137,
+      "missing_pct": 15.5174,
+      "populated": 17079,
+      "unique_non_null": 204
+    },
+    {
+      "column": "onet_knowledge__2_c_7_d_history_and_archeology__lv",
+      "missing": 13198,
+      "missing_pct": 65.2849,
+      "populated": 7018,
+      "unique_non_null": 210
+    },
+    {
+      "column": "onet_knowledge__2_c_7_e_philosophy_and_theology__im",
+      "missing": 3164,
+      "missing_pct": 15.651,
+      "populated": 17052,
+      "unique_non_null": 213
+    },
+    {
+      "column": "onet_knowledge__2_c_7_e_philosophy_and_theology__lv",
+      "missing": 11891,
+      "missing_pct": 58.8197,
+      "populated": 8325,
+      "unique_non_null": 227
+    },
+    {
+      "column": "onet_knowledge__2_c_8_a_public_safety_and_security__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 308
+    },
+    {
+      "column": "onet_knowledge__2_c_8_a_public_safety_and_security__lv",
+      "missing": 3529,
+      "missing_pct": 17.4565,
+      "populated": 16687,
+      "unique_non_null": 362
+    },
+    {
+      "column": "onet_knowledge__2_c_8_b_law_and_government__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 306
+    },
+    {
+      "column": "onet_knowledge__2_c_8_b_law_and_government__lv",
+      "missing": 4686,
+      "missing_pct": 23.1797,
+      "populated": 15530,
+      "unique_non_null": 346
+    },
+    {
+      "column": "onet_knowledge__2_c_9_a_telecommunications__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 253
+    },
+    {
+      "column": "onet_knowledge__2_c_9_a_telecommunications__lv",
+      "missing": 5582,
+      "missing_pct": 27.6118,
+      "populated": 14634,
+      "unique_non_null": 306
+    },
+    {
+      "column": "onet_knowledge__2_c_9_b_communications_and_media__im",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 289
+    },
+    {
+      "column": "onet_knowledge__2_c_9_b_communications_and_media__lv",
+      "missing": 4588,
+      "missing_pct": 22.6949,
+      "populated": 15628,
+      "unique_non_null": 353
+    },
+    {
+      "column": "onet_knowledge_importance_mean",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 698
+    },
+    {
+      "column": "onet_knowledge_level_mean",
+      "missing": 3002,
+      "missing_pct": 14.8496,
+      "populated": 17214,
+      "unique_non_null": 760
+    },
+    {
+      "column": "onet_work_activities__4_a_1_a_1_getting_information__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 198
+    },
+    {
+      "column": "onet_work_activities__4_a_1_a_1_getting_information__lv",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 361
+    },
+    {
+      "column": "onet_work_activities__4_a_1_a_2_monitoring_processes_materials_or_surroundings__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 243
+    },
+    {
+      "column": "onet_work_activities__4_a_1_a_2_monitoring_processes_materials_or_surroundings__lv",
+      "missing": 3051,
+      "missing_pct": 15.092,
+      "populated": 17165,
+      "unique_non_null": 345
+    },
+    {
+      "column": "onet_work_activities__4_a_1_b_1_identifying_objects_actions_and_events__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 221
+    },
+    {
+      "column": "onet_work_activities__4_a_1_b_1_identifying_objects_actions_and_events__lv",
+      "missing": 3051,
+      "missing_pct": 15.092,
+      "populated": 17165,
+      "unique_non_null": 356
+    },
+    {
+      "column": "onet_work_activities__4_a_1_b_2_inspecting_equipment_structures_or_materials__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 339
+    },
+    {
+      "column": "onet_work_activities__4_a_1_b_2_inspecting_equipment_structures_or_materials__lv",
+      "missing": 3551,
+      "missing_pct": 17.5653,
+      "populated": 16665,
+      "unique_non_null": 390
+    },
+    {
+      "column": "onet_work_activities__4_a_1_b_3_estimating_the_quantifiable_characteristics_of_products_events_or_information__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 256
+    },
+    {
+      "column": "onet_work_activities__4_a_1_b_3_estimating_the_quantifiable_characteristics_of_products_events_or_information__lv",
+      "missing": 3351,
+      "missing_pct": 16.576,
+      "populated": 16865,
+      "unique_non_null": 334
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_1_judging_the_qualities_of_objects_services_or_people__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 234
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_1_judging_the_qualities_of_objects_services_or_people__lv",
+      "missing": 3078,
+      "missing_pct": 15.2256,
+      "populated": 17138,
+      "unique_non_null": 327
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_2_processing_information__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 261
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_2_processing_information__lv",
+      "missing": 3051,
+      "missing_pct": 15.092,
+      "populated": 17165,
+      "unique_non_null": 369
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_3_evaluating_information_to_determine_compliance_with_standards__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 264
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_3_evaluating_information_to_determine_compliance_with_standards__lv",
+      "missing": 3051,
+      "missing_pct": 15.092,
+      "populated": 17165,
+      "unique_non_null": 360
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_4_analyzing_data_or_information__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 300
+    },
+    {
+      "column": "onet_work_activities__4_a_2_a_4_analyzing_data_or_information__lv",
+      "missing": 3246,
+      "missing_pct": 16.0566,
+      "populated": 16970,
+      "unique_non_null": 419
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_1_making_decisions_and_solving_problems__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 233
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_1_making_decisions_and_solving_problems__lv",
+      "missing": 3051,
+      "missing_pct": 15.092,
+      "populated": 17165,
+      "unique_non_null": 352
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_2_thinking_creatively__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 300
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_2_thinking_creatively__lv",
+      "missing": 3131,
+      "missing_pct": 15.4877,
+      "populated": 17085,
+      "unique_non_null": 394
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_3_updating_and_using_relevant_knowledge__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 258
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_3_updating_and_using_relevant_knowledge__lv",
+      "missing": 3051,
+      "missing_pct": 15.092,
+      "populated": 17165,
+      "unique_non_null": 359
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_4_developing_objectives_and_strategies__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 281
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_4_developing_objectives_and_strategies__lv",
+      "missing": 3279,
+      "missing_pct": 16.2198,
+      "populated": 16937,
+      "unique_non_null": 375
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_5_scheduling_work_and_activities__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 249
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_5_scheduling_work_and_activities__lv",
+      "missing": 3256,
+      "missing_pct": 16.1061,
+      "populated": 16960,
+      "unique_non_null": 356
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_6_organizing_planning_and_prioritizing_work__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 242
+    },
+    {
+      "column": "onet_work_activities__4_a_2_b_6_organizing_planning_and_prioritizing_work__lv",
+      "missing": 3024,
+      "missing_pct": 14.9584,
+      "populated": 17192,
+      "unique_non_null": 349
+    },
+    {
+      "column": "onet_work_activities__4_a_3_a_1_performing_general_physical_activities__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 349
+    },
+    {
+      "column": "onet_work_activities__4_a_3_a_1_performing_general_physical_activities__lv",
+      "missing": 3797,
+      "missing_pct": 18.7822,
+      "populated": 16419,
+      "unique_non_null": 431
+    },
+    {
+      "column": "onet_work_activities__4_a_3_a_2_handling_and_moving_objects__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 336
+    },
+    {
+      "column": "onet_work_activities__4_a_3_a_2_handling_and_moving_objects__lv",
+      "missing": 3910,
+      "missing_pct": 19.3411,
+      "populated": 16306,
+      "unique_non_null": 429
+    },
+    {
+      "column": "onet_work_activities__4_a_3_a_3_controlling_machines_and_processes__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 350
+    },
+    {
+      "column": "onet_work_activities__4_a_3_a_3_controlling_machines_and_processes__lv",
+      "missing": 4283,
+      "missing_pct": 21.1862,
+      "populated": 15933,
+      "unique_non_null": 419
+    },
+    {
+      "column": "onet_work_activities__4_a_3_a_4_operating_vehicles_mechanized_devices_or_equipment__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 354
+    },
+    {
+      "column": "onet_work_activities__4_a_3_a_4_operating_vehicles_mechanized_devices_or_equipment__lv",
+      "missing": 6194,
+      "missing_pct": 30.6391,
+      "populated": 14022,
+      "unique_non_null": 350
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_1_working_with_computers__im",
+      "missing": 3023,
+      "missing_pct": 14.9535,
+      "populated": 17193,
+      "unique_non_null": 339
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_1_working_with_computers__lv",
+      "missing": 3533,
+      "missing_pct": 17.4763,
+      "populated": 16683,
+      "unique_non_null": 373
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_2_drafting_laying_out_and_specifying_technical_devices_parts_and_equipment__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 291
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_2_drafting_laying_out_and_specifying_technical_devices_parts_and_equipment__lv",
+      "missing": 8043,
+      "missing_pct": 39.7853,
+      "populated": 12173,
+      "unique_non_null": 311
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_4_repairing_and_maintaining_mechanical_equipment__im",
+      "missing": 3038,
+      "missing_pct": 15.0277,
+      "populated": 17178,
+      "unique_non_null": 334
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_4_repairing_and_maintaining_mechanical_equipment__lv",
+      "missing": 7738,
+      "missing_pct": 38.2766,
+      "populated": 12478,
+      "unique_non_null": 342
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_5_repairing_and_maintaining_electronic_equipment__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 293
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_5_repairing_and_maintaining_electronic_equipment__lv",
+      "missing": 6702,
+      "missing_pct": 33.152,
+      "populated": 13514,
+      "unique_non_null": 326
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_6_documenting_recording_information__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 293
+    },
+    {
+      "column": "onet_work_activities__4_a_3_b_6_documenting_recording_information__lv",
+      "missing": 3159,
+      "missing_pct": 15.6262,
+      "populated": 17057,
+      "unique_non_null": 369
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_1_interpreting_the_meaning_of_information_for_others__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 286
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_1_interpreting_the_meaning_of_information_for_others__lv",
+      "missing": 3159,
+      "missing_pct": 15.6262,
+      "populated": 17057,
+      "unique_non_null": 389
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_2_communicating_with_supervisors_peers_or_subordinates__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 229
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_2_communicating_with_supervisors_peers_or_subordinates__lv",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 338
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_3_communicating_with_people_outside_the_organization__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 314
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_3_communicating_with_people_outside_the_organization__lv",
+      "missing": 3567,
+      "missing_pct": 17.6444,
+      "populated": 16649,
+      "unique_non_null": 396
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_4_establishing_and_maintaining_interpersonal_relationships__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 253
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_4_establishing_and_maintaining_interpersonal_relationships__lv",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 331
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_5_assisting_and_caring_for_others__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 311
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_5_assisting_and_caring_for_others__lv",
+      "missing": 3077,
+      "missing_pct": 15.2206,
+      "populated": 17139,
+      "unique_non_null": 387
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_6_selling_or_influencing_others__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 279
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_6_selling_or_influencing_others__lv",
+      "missing": 4274,
+      "missing_pct": 21.1417,
+      "populated": 15942,
+      "unique_non_null": 357
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_7_resolving_conflicts_and_negotiating_with_others__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 276
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_7_resolving_conflicts_and_negotiating_with_others__lv",
+      "missing": 3060,
+      "missing_pct": 15.1365,
+      "populated": 17156,
+      "unique_non_null": 384
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_8_performing_for_or_working_directly_with_the_public__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 355
+    },
+    {
+      "column": "onet_work_activities__4_a_4_a_8_performing_for_or_working_directly_with_the_public__lv",
+      "missing": 4536,
+      "missing_pct": 22.4377,
+      "populated": 15680,
+      "unique_non_null": 397
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_1_coordinating_the_work_and_activities_of_others__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 264
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_1_coordinating_the_work_and_activities_of_others__lv",
+      "missing": 3122,
+      "missing_pct": 15.4432,
+      "populated": 17094,
+      "unique_non_null": 353
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_2_developing_and_building_teams__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 267
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_2_developing_and_building_teams__lv",
+      "missing": 3197,
+      "missing_pct": 15.8142,
+      "populated": 17019,
+      "unique_non_null": 349
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_3_training_and_teaching_others__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 292
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_3_training_and_teaching_others__lv",
+      "missing": 3105,
+      "missing_pct": 15.3591,
+      "populated": 17111,
+      "unique_non_null": 352
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_4_guiding_directing_and_motivating_subordinates__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 289
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_4_guiding_directing_and_motivating_subordinates__lv",
+      "missing": 3475,
+      "missing_pct": 17.1894,
+      "populated": 16741,
+      "unique_non_null": 385
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_5_coaching_and_developing_others__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 271
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_5_coaching_and_developing_others__lv",
+      "missing": 3213,
+      "missing_pct": 15.8934,
+      "populated": 17003,
+      "unique_non_null": 372
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_6_providing_consultation_and_advice_to_others__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 269
+    },
+    {
+      "column": "onet_work_activities__4_a_4_b_6_providing_consultation_and_advice_to_others__lv",
+      "missing": 3297,
+      "missing_pct": 16.3089,
+      "populated": 16919,
+      "unique_non_null": 385
+    },
+    {
+      "column": "onet_work_activities__4_a_4_c_1_performing_administrative_activities__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 287
+    },
+    {
+      "column": "onet_work_activities__4_a_4_c_1_performing_administrative_activities__lv",
+      "missing": 3533,
+      "missing_pct": 17.4763,
+      "populated": 16683,
+      "unique_non_null": 354
+    },
+    {
+      "column": "onet_work_activities__4_a_4_c_2_staffing_organizational_units__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 269
+    },
+    {
+      "column": "onet_work_activities__4_a_4_c_2_staffing_organizational_units__lv",
+      "missing": 5916,
+      "missing_pct": 29.2639,
+      "populated": 14300,
+      "unique_non_null": 327
+    },
+    {
+      "column": "onet_work_activities__4_a_4_c_3_monitoring_and_controlling_resources__im",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 271
+    },
+    {
+      "column": "onet_work_activities__4_a_4_c_3_monitoring_and_controlling_resources__lv",
+      "missing": 3688,
+      "missing_pct": 18.243,
+      "populated": 16528,
+      "unique_non_null": 347
+    },
+    {
+      "column": "onet_work_activities_importance_mean",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 719
+    },
+    {
+      "column": "onet_work_activities_level_mean",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 763
+    },
+    {
+      "column": "onet_title",
+      "missing": 2997,
+      "missing_pct": 14.8249,
+      "populated": 17219,
+      "unique_non_null": 769
+    },
+    {
+      "column": "employment_change_pct",
+      "missing": 3048,
+      "missing_pct": 15.0772,
+      "populated": 17168,
+      "unique_non_null": 831
+    },
+    {
+      "column": "wage_change_pct",
+      "missing": 499,
+      "missing_pct": 2.4683,
+      "populated": 19717,
+      "unique_non_null": 979
+    }
+  ]
+}

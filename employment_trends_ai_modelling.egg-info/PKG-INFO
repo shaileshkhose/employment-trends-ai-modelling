@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: employment-trends-ai-modelling
+Version: 0.1.0
+Summary: Reproducible draft analysis of Illinois employment trends and AI exposure
+Requires-Python: >=3.10
+Requires-Dist: pandas>=2.0
+Requires-Dist: matplotlib>=3.7
+Requires-Dist: openpyxl>=3.1
+Requires-Dist: xlrd>=2.0.1
+Requires-Dist: scipy>=1.11

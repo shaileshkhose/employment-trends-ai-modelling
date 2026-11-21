@@ -1,0 +1,1737 @@
+year,geography,table_id,category,label,measure,value,numeric_value,source_file
+2024,Illinois,ACSDP5Y2024,Illinois,10 to 14 years,estimate,"806,396",806396.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,10 to 14 years,margin_of_error,"±5,970",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,10 to 14 years,percent,6.4%,6.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,10 to 14 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,15 to 19 years,estimate,"839,956",839956.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,15 to 19 years,margin_of_error,"±1,205",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,15 to 19 years,percent,6.6%,6.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,15 to 19 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,16 years and over,estimate,"10,264,353",10264353.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,16 years and over,margin_of_error,"±2,949",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,16 years and over,percent,80.9%,80.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,16 years and over,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,18 years and over,estimate,"9,921,459",9921459.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,18 years and over,estimate,"9,921,459",9921459.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,18 years and over,margin_of_error,±361,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,18 years and over,margin_of_error,±361,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,18 years and over,percent,78.2%,78.2,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,18 years and over,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,18 years and over,percent,"9,921,459",9921459.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,18 years and over,percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,20 to 24 years,estimate,"825,584",825584.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,20 to 24 years,margin_of_error,"±1,272",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,20 to 24 years,percent,6.5%,6.5,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,20 to 24 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,21 years and over,estimate,"9,433,459",9433459.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,21 years and over,margin_of_error,"±3,452",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,21 years and over,percent,74.3%,74.3,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,21 years and over,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,25 to 34 years,estimate,"1,726,336",1726336.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,25 to 34 years,margin_of_error,±924,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,25 to 34 years,percent,13.6%,13.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,25 to 34 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,35 to 44 years,estimate,"1,687,923",1687923.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,35 to 44 years,margin_of_error,±909,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,35 to 44 years,percent,13.3%,13.3,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,35 to 44 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,45 to 54 years,estimate,"1,575,366",1575366.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,45 to 54 years,margin_of_error,±808,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,45 to 54 years,percent,12.4%,12.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,45 to 54 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,5 to 9 years,estimate,"764,647",764647.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,5 to 9 years,margin_of_error,"±6,032",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,5 to 9 years,percent,6.0%,6.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,5 to 9 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,55 to 59 years,estimate,"807,273",807273.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,55 to 59 years,margin_of_error,"±5,130",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,55 to 59 years,percent,6.4%,6.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,55 to 59 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,60 to 64 years,estimate,"813,892",813892.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,60 to 64 years,margin_of_error,"±5,167",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,60 to 64 years,percent,6.4%,6.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,60 to 64 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,62 years and over,estimate,"2,628,461",2628461.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,62 years and over,margin_of_error,"±4,340",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,62 years and over,percent,20.7%,20.7,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,62 years and over,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 to 74 years,estimate,"1,273,219",1273219.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 to 74 years,margin_of_error,±733,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 to 74 years,percent,10.0%,10.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 to 74 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 years and over,estimate,"2,156,214",2156214.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 years and over,estimate,"2,156,214",2156214.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 years and over,margin_of_error,±638,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 years and over,margin_of_error,±638,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 years and over,percent,17.0%,17.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 years and over,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 years and over,percent,"2,156,214",2156214.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,65 years and over,percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,75 to 84 years,estimate,"624,933",624933.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,75 to 84 years,margin_of_error,"±4,365",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,75 to 84 years,percent,4.9%,4.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,75 to 84 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,85 years and over,estimate,"258,062",258062.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,85 years and over,margin_of_error,"±4,405",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,85 years and over,percent,2.0%,2.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,85 years and over,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,African American,estimate,"1,021,629",1021629.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,African American,margin_of_error,"±11,565",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,African American,percent,8.0%,8.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,African American,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native,estimate,"81,090",81090.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native,estimate,"230,335",230335.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native,margin_of_error,"±4,028",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native,margin_of_error,"±5,651",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native,percent,0.6%,0.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native,percent,1.8%,1.8,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native alone,estimate,"9,555",9555.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native alone,margin_of_error,±769,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native alone,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,American Indian and Alaska Native alone,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian,estimate,"762,007",762007.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian,estimate,"902,899",902899.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian,margin_of_error,"±3,454",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian,margin_of_error,"±2,694",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian,percent,6.0%,6.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian,percent,7.1%,7.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian Indian,estimate,"263,055",263055.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian Indian,margin_of_error,"±6,348",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian Indian,percent,2.1%,2.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian Indian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian alone,estimate,"754,004",754004.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian alone,margin_of_error,"±3,408",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian alone,percent,5.9%,5.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Asian alone,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Aztec,estimate,"36,119",36119.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Aztec,margin_of_error,"±2,819",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Aztec,percent,0.3%,0.3,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Aztec,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American,estimate,"1,723,233",1723233.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American,estimate,"1,950,311",1950311.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American,margin_of_error,"±6,190",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American,margin_of_error,"±4,607",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American,percent,13.6%,13.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American,percent,15.4%,15.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American alone,estimate,"1,693,169",1693169.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American alone,margin_of_error,"±5,997",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American alone,percent,13.3%,13.3,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American alone,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American and American Indian and Alaska Native,estimate,"13,503",13503.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American and American Indian and Alaska Native,margin_of_error,"±1,527",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American and American Indian and Alaska Native,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American and American Indian and Alaska Native,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American and Some Other Race,estimate,"25,787",25787.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American and Some Other Race,margin_of_error,"±2,215",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American and Some Other Race,percent,0.2%,0.2,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Black or African American and Some Other Race,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Blackfeet Tribe of the Blackfeet Indian Reservation of Montana,estimate,371,371.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Blackfeet Tribe of the Blackfeet Indian Reservation of Montana,margin_of_error,±152,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Blackfeet Tribe of the Blackfeet Indian Reservation of Montana,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Blackfeet Tribe of the Blackfeet Indian Reservation of Montana,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Chamorro,estimate,487,487.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Chamorro,margin_of_error,±189,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Chamorro,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Chamorro,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Chinese,estimate,"138,303",138303.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Chinese,margin_of_error,"±3,875",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Chinese,percent,1.1%,1.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Chinese,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,"Citizen, 18 and over population",estimate,"9,094,987",9094987.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,"Citizen, 18 and over population",margin_of_error,"±11,081",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,"Citizen, 18 and over population",percent,"9,094,987",9094987.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,"Citizen, 18 and over population",percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Cuban,estimate,"32,552",32552.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Cuban,margin_of_error,"±2,520",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Cuban,percent,0.3%,0.3,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Cuban,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Egyptian,estimate,"6,891",6891.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Egyptian,margin_of_error,"±1,137",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Egyptian,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Egyptian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,English,estimate,"616,024",616024.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,English,margin_of_error,"±9,317",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,English,percent,4.9%,4.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,English,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Ethiopian,estimate,"6,992",6992.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Ethiopian,margin_of_error,"±1,402",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Ethiopian,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Ethiopian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,estimate,"6,422,318",6422318.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,estimate,"5,066,030",5066030.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,estimate,"1,194,648",1194648.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,estimate,"4,674,340",4674340.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,margin_of_error,±939,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,margin_of_error,±759,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,margin_of_error,±445,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,margin_of_error,"±6,187",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,percent,50.6%,50.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,percent,51.1%,51.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,percent,55.4%,55.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,percent,51.4%,51.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Female,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Filipino,estimate,"134,975",134975.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Filipino,margin_of_error,"±4,924",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Filipino,percent,1.1%,1.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Filipino,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,German,estimate,"801,622",801622.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,German,margin_of_error,"±9,540",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,German,percent,6.3%,6.3,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,German,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Haitian,estimate,"6,147",6147.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Haitian,margin_of_error,±935,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Haitian,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Haitian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Hispanic or Latino (of any race),estimate,"2,387,049",2387049.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Hispanic or Latino (of any race),margin_of_error,±283,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Hispanic or Latino (of any race),percent,18.8%,18.8,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Hispanic or Latino (of any race),percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Irish,estimate,"452,388",452388.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Irish,margin_of_error,"±6,326",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Irish,percent,3.6%,3.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Irish,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Italian,estimate,"258,383",258383.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Italian,margin_of_error,"±5,681",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Italian,percent,2.0%,2.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Italian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Jamaican,estimate,"9,827",9827.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Jamaican,margin_of_error,"±1,085",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Jamaican,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Jamaican,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Japanese,estimate,"16,441",16441.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Japanese,margin_of_error,"±1,183",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Japanese,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Japanese,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Korean,estimate,"59,252",59252.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Korean,margin_of_error,"±2,788",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Korean,percent,0.5%,0.5,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Korean,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Lebanese,estimate,"9,440",9440.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Lebanese,margin_of_error,"±1,260",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Lebanese,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Lebanese,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,estimate,"6,272,480",6272480.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,estimate,"4,855,429",4855429.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,estimate,"961,566",961566.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,estimate,"4,420,647",4420647.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,margin_of_error,±939,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,margin_of_error,±719,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,margin_of_error,±508,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,margin_of_error,"±7,052",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,percent,49.4%,49.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,percent,48.9%,48.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,percent,44.6%,44.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,percent,48.6%,48.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Male,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Maya,estimate,"7,962",7962.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Maya,margin_of_error,"±1,231",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Maya,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Maya,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Median age (years),estimate,39.0,39.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Median age (years),margin_of_error,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Median age (years),percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Median age (years),percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Mexican,estimate,"1,825,458",1825458.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Mexican,margin_of_error,"±9,864",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Mexican,percent,14.4%,14.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Mexican,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian,estimate,"2,067",2067.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian,margin_of_error,±485,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander,estimate,"5,302",5302.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander,estimate,"18,818",18818.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander,margin_of_error,±750,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander,margin_of_error,"±1,321",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander,percent,0.1%,0.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander alone,estimate,"2,963",2963.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander alone,margin_of_error,±367,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander alone,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Hawaiian and Other Pacific Islander alone,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Village of Barrow Inupiat Traditional Government,estimate,99,99.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Village of Barrow Inupiat Traditional Government,margin_of_error,±155,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Village of Barrow Inupiat Traditional Government,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Native Village of Barrow Inupiat Traditional Government,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Navajo Nation,estimate,681,681.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Navajo Nation,margin_of_error,±431,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Navajo Nation,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Navajo Nation,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Nigerian,estimate,"30,903",30903.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Nigerian,margin_of_error,"±3,059",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Nigerian,percent,0.2%,0.2,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Nigerian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Nome Eskimo Community,estimate,0,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Nome Eskimo Community,margin_of_error,±30,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Nome Eskimo Community,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Nome Eskimo Community,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Not Hispanic or Latino,estimate,"10,307,749",10307749.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Not Hispanic or Latino,margin_of_error,±285,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Not Hispanic or Latino,percent,81.2%,81.2,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Not Hispanic or Latino,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,One race,estimate,"11,313,781",11313781.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,One race,estimate,"11,313,781",11313781.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,One race,margin_of_error,"±14,114",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,One race,margin_of_error,"±14,114",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,One race,percent,89.1%,89.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,One race,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,One race,percent,89.1%,89.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,One race,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other American Indian and Alaska Native,estimate,"35,858",35858.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other American Indian and Alaska Native,margin_of_error,"±2,233",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other American Indian and Alaska Native,percent,0.3%,0.3,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other American Indian and Alaska Native,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Asian,estimate,"122,315",122315.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Asian,margin_of_error,"±4,532",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Asian,percent,1.0%,1.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Asian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Black or African American,estimate,"645,807",645807.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Black or African American,margin_of_error,"±10,812",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Black or African American,percent,5.1%,5.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Black or African American,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Hispanic or Latino,estimate,"321,938",321938.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Hispanic or Latino,margin_of_error,"±7,780",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Hispanic or Latino,percent,2.5%,2.5,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Hispanic or Latino,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Native Hawaiian and Other Pacific Islander,estimate,"1,610",1610.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Native Hawaiian and Other Pacific Islander,margin_of_error,±335,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Native Hawaiian and Other Pacific Islander,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other Native Hawaiian and Other Pacific Islander,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other White,estimate,"5,598,232",5598232.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other White,margin_of_error,"±13,894",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other White,percent,44.1%,44.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Other White,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Puerto Rican,estimate,"207,101",207101.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Puerto Rican,margin_of_error,"±6,396",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Puerto Rican,percent,1.6%,1.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Puerto Rican,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Samoan,estimate,"1,138",1138.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Samoan,margin_of_error,±394,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Samoan,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Samoan,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),estimate,97.7,97.7,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),estimate,95.8,95.8,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),estimate,80.5,80.5,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),margin_of_error,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),margin_of_error,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),margin_of_error,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Sex ratio (males per 100 females),percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Somali,estimate,"1,928",1928.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Somali,margin_of_error,±729,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Somali,percent,0.0%,0.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Somali,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race,estimate,"999,169",999169.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race,estimate,"2,016,719",2016719.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race,margin_of_error,"±13,314",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race,margin_of_error,"±11,333",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race,percent,7.9%,7.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race,percent,15.9%,15.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race alone,estimate,"47,368",47368.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race alone,margin_of_error,"±2,825",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race alone,percent,0.4%,0.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Some Other Race alone,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total housing units,estimate,"5,457,452",5457452.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total housing units,margin_of_error,±471,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total housing units,percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total housing units,percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,estimate,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,estimate,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,estimate,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,estimate,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,margin_of_error,*****,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,margin_of_error,*****,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,margin_of_error,*****,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,margin_of_error,*****,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,percent,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,percent,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,percent,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,percent,"12,694,798",12694798.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Total population,percent,(X),,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,estimate,"1,381,017",1381017.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,estimate,"1,381,017",1381017.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,estimate,"430,025",430025.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,margin_of_error,"±14,114",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,margin_of_error,"±14,114",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,margin_of_error,"±7,472",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,percent,10.9%,10.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,percent,10.9%,10.9,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,percent,3.4%,3.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two or More Races,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,"Two races excluding Some Other Race, and three or more races",estimate,"334,045",334045.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,"Two races excluding Some Other Race, and three or more races",margin_of_error,"±6,466",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,"Two races excluding Some Other Race, and three or more races",percent,2.6%,2.6,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,"Two races excluding Some Other Race, and three or more races",percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two races including Some Other Race,estimate,"95,980",95980.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two races including Some Other Race,margin_of_error,"±3,622",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two races including Some Other Race,percent,0.8%,0.8,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Two races including Some Other Race,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Under 18 years,estimate,"2,773,339",2773339.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Under 18 years,margin_of_error,±364,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Under 18 years,percent,21.8%,21.8,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Under 18 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Under 5 years,estimate,"691,211",691211.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Under 5 years,margin_of_error,±510,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Under 5 years,percent,5.4%,5.4,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Under 5 years,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Vietnamese,estimate,"27,666",27666.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Vietnamese,margin_of_error,"±2,233",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Vietnamese,percent,0.2%,0.2,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,Vietnamese,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White,estimate,"7,742,980",7742980.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White,estimate,"9,041,906",9041906.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White,margin_of_error,"±9,550",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White,margin_of_error,"±14,057",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White,percent,61.0%,61.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White,percent,71.2%,71.2,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White alone,estimate,"7,370,665",7370665.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White alone,margin_of_error,"±3,871",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White alone,percent,58.1%,58.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White alone,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and American Indian and Alaska Native,estimate,"67,962",67962.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and American Indian and Alaska Native,margin_of_error,"±1,807",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and American Indian and Alaska Native,percent,0.5%,0.5,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and American Indian and Alaska Native,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Asian,estimate,"101,806",101806.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Asian,margin_of_error,"±3,295",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Asian,percent,0.8%,0.8,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Asian,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Black or African American,estimate,"138,161",138161.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Black or African American,margin_of_error,"±4,844",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Black or African American,percent,1.1%,1.1,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Black or African American,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Some Other Race,estimate,"913,187",913187.0,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Some Other Race,margin_of_error,"±12,613",,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Some Other Race,percent,7.2%,7.2,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSDP5Y2024,Illinois,White and Some Other Race,percent,±0.1,,ACS Demographic and Housing Estimates.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$10,000 to $14,999",estimate,1.5%,1.5,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$10,000 to $14,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$100,000 to $149,999",estimate,21.1%,21.1,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$100,000 to $149,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$15,000 to $24,999",estimate,3.5%,3.5,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$15,000 to $24,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$150,000 to $199,999",estimate,13.2%,13.2,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$150,000 to $199,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$200,000 or more",estimate,18.7%,18.7,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$200,000 or more",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$25,000 to $34,999",estimate,4.4%,4.4,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$25,000 to $34,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$35,000 to $49,999",estimate,7.9%,7.9,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$35,000 to $49,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$50,000 to $74,999",estimate,13.7%,13.7,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$50,000 to $74,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$75,000 to $99,999",estimate,13.0%,13.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"$75,000 to $99,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Family income in the past 12 months,estimate,41.2%,41.2,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Family income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Household income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Household income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"Less than $10,000",estimate,3.0%,3.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,"Less than $10,000",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Mean income (dollars),estimate,"139,698",139698.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Mean income (dollars),margin_of_error,±636,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Median income (dollars),estimate,"106,018",106018.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Median income (dollars),margin_of_error,±574,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Nonfamily income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Nonfamily income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Total,estimate,"3,130,978",3130978.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Families,Total,margin_of_error,"±10,019",,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Female,"9th to 12th grade, no diploma",estimate,"198,024",198024.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,"9th to 12th grade, no diploma",margin_of_error,"±3,527",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,American Indian or Alaska Native alone,estimate,"24,659",24659.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,American Indian or Alaska Native alone,margin_of_error,"±1,320",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Asian alone,estimate,"285,534",285534.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Asian alone,margin_of_error,"±1,406",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Associate's degree,estimate,"409,295",409295.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Associate's degree,margin_of_error,"±4,717",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree,estimate,"1,033,370",1033370.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree,estimate,"61,911",61911.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree,margin_of_error,"±7,155",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree,margin_of_error,±322,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"105,251",105251.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"1,764,615",1764615.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"421,490",421490.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"406,564",406564.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"604,084",604084.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"332,477",332477.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"1,228,466",1228466.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"1,200,233",1200233.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"178,575",178575.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"5,242",5242.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"189,746",189746.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,472,472.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"50,394",50394.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"111,720",111720.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,"143,704",143704.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±2,603",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±10,862",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±4,443",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±3,684",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±5,496",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±4,337",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±8,260",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±7,668",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±3,573",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,±617,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±2,289",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,±125,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±1,666",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±3,158",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,"±3,301",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Bachelor's degree or higher,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Black alone,estimate,"629,550",629550.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Black alone,margin_of_error,"±2,558",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Graduate or professional degree,estimate,"731,245",731245.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Graduate or professional degree,estimate,"79,410",79410.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Graduate or professional degree,margin_of_error,"±7,661",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Graduate or professional degree,margin_of_error,±632,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate (includes equivalency),estimate,"174,059",174059.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate (includes equivalency),estimate,"1,066,729",1066729.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate (includes equivalency),estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate (includes equivalency),estimate,"32,460",32460.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate (includes equivalency),margin_of_error,"±3,022",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate (includes equivalency),margin_of_error,"±8,852",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate (includes equivalency),margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate (includes equivalency),margin_of_error,±253,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"4,105,694",4105694.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"816,741",816741.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"774,393",774393.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"1,458,054",1458054.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"1,056,506",1056506.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"2,746,873",2746873.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"2,662,952",2662952.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"569,932",569932.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"17,695",17695.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"259,167",259167.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"1,640",1640.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"203,570",203570.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"306,817",306817.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,estimate,"498,543",498543.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±5,099",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±1,976",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±1,999",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±3,201",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±2,621",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±4,336",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±3,372",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±3,207",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±1,196",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±1,811",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,±324,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±3,457",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±4,595",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,High school graduate or higher,margin_of_error,"±2,751",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Hispanic or Latino Origin,estimate,"677,691",677691.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Hispanic or Latino Origin,margin_of_error,±345,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Less than 9th grade,estimate,"196,131",196131.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Less than 9th grade,margin_of_error,"±3,373",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Less than high school graduate,estimate,"53,149",53149.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Less than high school graduate,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Less than high school graduate,estimate,"26,997",26997.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Less than high school graduate,margin_of_error,"±2,062",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Less than high school graduate,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Less than high school graduate,margin_of_error,±565,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Native Hawaiian and Other Pacific Islander alone,estimate,"1,842",1842.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Native Hawaiian and Other Pacific Islander alone,margin_of_error,±346,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 18 to 24 years,estimate,"566,181",566181.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 18 to 24 years,margin_of_error,±757,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 25 to 34 years,estimate,"856,719",856719.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 25 to 34 years,margin_of_error,±604,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 25 years and over,estimate,"4,499,849",4499849.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 25 years and over,margin_of_error,±710,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 25 years and over with earnings,estimate,"47,267",47267.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 25 years and over with earnings,margin_of_error,±250,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 35 to 44 years,estimate,"837,697",837697.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 35 to 44 years,margin_of_error,±511,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 45 to 64 years,estimate,"1,610,785",1610785.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 45 to 64 years,margin_of_error,±694,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 65 years and over,estimate,"1,194,648",1194648.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Population 65 years and over,margin_of_error,±445,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Some college or associate's degree,estimate,"233,722",233722.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Some college or associate's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Some college or associate's degree,estimate,"39,444",39444.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Some college or associate's degree,margin_of_error,"±3,497",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Some college or associate's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Some college or associate's degree,margin_of_error,±342,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,"Some college, no degree",estimate,"865,055",865055.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,"Some college, no degree",margin_of_error,"±7,111",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Some other race alone,estimate,"297,066",297066.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Some other race alone,margin_of_error,"±4,341",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Two or more races,estimate,"373,085",373085.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,Two or more races,margin_of_error,"±4,955",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,White alone,estimate,"2,888,113",2888113.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,White alone,margin_of_error,"±3,435",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,"White alone, not Hispanic or Latino",estimate,"2,785,468",2785468.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Female,"White alone, not Hispanic or Latino",margin_of_error,"±1,618",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$10,000 to $14,999",estimate,3.2%,3.2,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$10,000 to $14,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$100,000 to $149,999",estimate,18.0%,18.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$100,000 to $149,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$15,000 to $24,999",estimate,5.9%,5.9,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$15,000 to $24,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$150,000 to $199,999",estimate,10.1%,10.1,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$150,000 to $199,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$200,000 or more",estimate,13.8%,13.8,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$200,000 or more",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$25,000 to $34,999",estimate,6.3%,6.3,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$25,000 to $34,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$35,000 to $49,999",estimate,9.7%,9.7,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$35,000 to $49,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$50,000 to $74,999",estimate,14.8%,14.8,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$50,000 to $74,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$75,000 to $99,999",estimate,12.6%,12.6,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"$75,000 to $99,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Family income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Family income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Household income in the past 12 months,estimate,38.6%,38.6,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Household income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"Less than $10,000",estimate,5.4%,5.4,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,"Less than $10,000",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Mean income (dollars),estimate,"115,638",115638.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Mean income (dollars),margin_of_error,±467,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Median income (dollars),estimate,"83,390",83390.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Median income (dollars),margin_of_error,±362,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Nonfamily income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Nonfamily income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Total,estimate,"5,036,449",5036449.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Households,Total,margin_of_error,"±8,009",,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Male,"9th to 12th grade, no diploma",estimate,"238,697",238697.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,"9th to 12th grade, no diploma",margin_of_error,"±4,238",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,American Indian or Alaska Native alone,estimate,"26,685",26685.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,American Indian or Alaska Native alone,margin_of_error,"±1,470",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Asian alone,estimate,"260,229",260229.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Asian alone,margin_of_error,"±1,388",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Associate's degree,estimate,"321,328",321328.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Associate's degree,margin_of_error,"±3,775",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree,estimate,"947,710",947710.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree,estimate,"87,667",87667.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree,margin_of_error,"±7,629",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree,margin_of_error,±836,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"79,788",79788.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"1,553,534",1553534.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"354,360",354360.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"343,672",343672.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"537,152",537152.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"318,350",318350.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"1,117,534",1117534.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"1,096,114",1096114.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"113,521",113521.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"4,133",4133.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"179,883",179883.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,341,341.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"40,709",40709.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"97,413",97413.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,"120,088",120088.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±2,369",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±10,124",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±3,609",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±3,986",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±5,224",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±3,378",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±7,408",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±6,939",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±3,484",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,±500,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±2,022",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,±120,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±1,682",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±2,574",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,"±2,846",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Bachelor's degree or higher,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Black alone,estimate,"519,372",519372.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Black alone,margin_of_error,"±2,142",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Graduate or professional degree,estimate,"605,824",605824.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Graduate or professional degree,estimate,"111,005",111005.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Graduate or professional degree,margin_of_error,"±6,895",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Graduate or professional degree,margin_of_error,"±1,264",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate (includes equivalency),estimate,"220,279",220279.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate (includes equivalency),estimate,"1,134,322",1134322.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate (includes equivalency),estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate (includes equivalency),estimate,"48,313",48313.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate (includes equivalency),margin_of_error,"±2,888",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate (includes equivalency),margin_of_error,"±9,798",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate (includes equivalency),margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate (includes equivalency),margin_of_error,±395,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"3,825,556",3825556.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"811,706",811706.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"765,894",765894.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"1,401,450",1401450.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"846,506",846506.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"2,598,086",2598086.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"2,523,561",2523561.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"454,236",454236.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"18,947",18947.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"242,360",242360.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"1,335",1335.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"207,067",207067.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"303,525",303525.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,estimate,"504,529",504529.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±5,479",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±2,148",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±2,287",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±3,945",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±2,348",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±3,816",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±3,255",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±2,689",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±1,233",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±1,633",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,±255,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±3,820",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±4,105",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,High school graduate or higher,margin_of_error,"±3,639",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Hispanic or Latino Origin,estimate,"715,730",715730.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Hispanic or Latino Origin,margin_of_error,±503,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Less than 9th grade,estimate,"202,902",202902.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Less than 9th grade,margin_of_error,"±3,747",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Less than high school graduate,estimate,"70,712",70712.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Less than high school graduate,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Less than high school graduate,estimate,"39,819",39819.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Less than high school graduate,margin_of_error,"±1,690",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Less than high school graduate,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Less than high school graduate,margin_of_error,±644,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Native Hawaiian and Other Pacific Islander alone,estimate,"1,814",1814.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Native Hawaiian and Other Pacific Islander alone,margin_of_error,±339,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 18 to 24 years,estimate,"588,274",588274.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 18 to 24 years,margin_of_error,±755,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 25 to 34 years,estimate,"869,617",869617.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 25 to 34 years,margin_of_error,±828,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 25 years and over,estimate,"4,267,155",4267155.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 25 years and over,margin_of_error,"±1,030",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 25 years and over with earnings,estimate,"64,335",64335.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 25 years and over with earnings,margin_of_error,±417,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 35 to 44 years,estimate,"850,226",850226.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 35 to 44 years,margin_of_error,±712,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 45 to 64 years,estimate,"1,585,746",1585746.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 45 to 64 years,margin_of_error,±820,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 65 years and over,estimate,"961,566",961566.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Population 65 years and over,margin_of_error,±508,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Some college or associate's degree,estimate,"217,495",217495.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Some college or associate's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Some college or associate's degree,estimate,"59,348",59348.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Some college or associate's degree,margin_of_error,"±3,109",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Some college or associate's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Some college or associate's degree,margin_of_error,±494,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,"Some college, no degree",estimate,"816,372",816372.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,"Some college, no degree",margin_of_error,"±5,784",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Some other race alone,estimate,"318,161",318161.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Some other race alone,margin_of_error,"±4,646",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Two or more races,estimate,"381,525",381525.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,Two or more races,margin_of_error,"±4,590",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,White alone,estimate,"2,759,369",2759369.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,White alone,margin_of_error,"±3,114",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,"White alone, not Hispanic or Latino",estimate,"2,663,815",2663815.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Male,"White alone, not Hispanic or Latino",margin_of_error,"±1,338",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$10,000 to $14,999",estimate,0.7%,0.7,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$10,000 to $14,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$100,000 to $149,999",estimate,23.4%,23.4,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$100,000 to $149,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$15,000 to $24,999",estimate,1.8%,1.8,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$15,000 to $24,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$150,000 to $199,999",estimate,16.0%,16.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$150,000 to $199,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$200,000 or more",estimate,24.0%,24.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$200,000 or more",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$25,000 to $34,999",estimate,2.7%,2.7,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$25,000 to $34,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$35,000 to $49,999",estimate,5.6%,5.6,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$35,000 to $49,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$50,000 to $74,999",estimate,11.7%,11.7,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$50,000 to $74,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$75,000 to $99,999",estimate,12.7%,12.7,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"$75,000 to $99,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Family income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Family income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Household income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Household income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"Less than $10,000",estimate,1.2%,1.2,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,"Less than $10,000",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Mean income (dollars),estimate,"163,398",163398.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Mean income (dollars),margin_of_error,±774,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Median income (dollars),estimate,"127,091",127091.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Median income (dollars),margin_of_error,±593,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Nonfamily income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Nonfamily income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Total,estimate,"2,282,435",2282435.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Married-couple families,Total,margin_of_error,"±11,482",,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),1 worker,estimate,"104,245",104245.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),1 worker,margin_of_error,"±1,134",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"2 workers, both spouses worked",estimate,"188,833",188833.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"2 workers, both spouses worked",margin_of_error,"±1,092",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"2 workers, other",estimate,"115,915",115915.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"2 workers, other",margin_of_error,"±1,315",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"3 or more workers, both spouses worked",estimate,"200,606",200606.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"3 or more workers, both spouses worked",margin_of_error,"±2,040",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"3 or more workers, other",estimate,"148,060",148060.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"3 or more workers, other",margin_of_error,"±2,282",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),All families,estimate,"139,698",139698.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),All families,margin_of_error,±636,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),All households,estimate,"115,638",115638.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),All households,margin_of_error,±467,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),American Indian and Alaska Native,estimate,"29,135",29135.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),American Indian and Alaska Native,margin_of_error,±994,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Asian,estimate,"57,557",57557.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Asian,margin_of_error,±998,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Black or African American,estimate,"30,402",30402.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Black or African American,margin_of_error,±360,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Hispanic or Latino origin (of any race),estimate,"28,648",28648.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Hispanic or Latino origin (of any race),margin_of_error,±274,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Native Hawaiian and Other Pacific Islander,estimate,"33,961",33961.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Native Hawaiian and Other Pacific Islander,margin_of_error,"±5,278",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),No workers,estimate,"77,573",77573.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),No workers,margin_of_error,"±1,176",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Some other race,estimate,"26,941",26941.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Some other race,margin_of_error,±363,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Total population,estimate,"46,406",46406.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Total population,margin_of_error,±212,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Two or more races,estimate,"31,616",31616.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),Two or more races,margin_of_error,±472,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),White,estimate,"54,209",54209.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),White,margin_of_error,±275,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"White alone, not Hispanic or Latino",estimate,"55,415",55415.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"White alone, not Hispanic or Latino",margin_of_error,±280,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With Social Security income,estimate,"24,173",24173.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With Social Security income,margin_of_error,±95,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With Supplemental Security Income (SSI),estimate,"11,482",11482.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With Supplemental Security Income (SSI),margin_of_error,±122,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With cash public assistance,estimate,"4,301",4301.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With cash public assistance,margin_of_error,±133,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With cash public assistance income or Food Stamps/SNAP,estimate,(X),,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With cash public assistance income or Food Stamps/SNAP,margin_of_error,(X),,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With earnings,estimate,"119,090",119090.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With earnings,margin_of_error,±519,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"With interest, dividends, or net rental income",estimate,"26,528",26528.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),"With interest, dividends, or net rental income",margin_of_error,±699,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With other types of income,estimate,"15,850",15850.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With other types of income,margin_of_error,±246,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With retirement income,estimate,"36,075",36075.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With retirement income,margin_of_error,±389,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With self-employment income,estimate,"45,684",45684.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With self-employment income,margin_of_error,±896,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With wages or salary income,estimate,"116,849",116849.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Mean income (dollars),With wages or salary income,margin_of_error,±518,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),1 earner,estimate,"70,790",70790.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),1 earner,margin_of_error,±535,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),15 to 24 years,estimate,"42,118",42118.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),15 to 24 years,margin_of_error,"±1,079",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),2 earners,estimate,"133,667",133667.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),2 earners,margin_of_error,±685,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),2-person families,estimate,"91,001",91001.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),2-person families,margin_of_error,±527,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),25 to 44 years,estimate,"93,980",93980.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),25 to 44 years,margin_of_error,±655,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),3 or more earners,estimate,"158,190",158190.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),3 or more earners,margin_of_error,"±1,300",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),3-person families,estimate,"109,163",109163.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),3-person families,margin_of_error,"±1,219",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),4-person families,estimate,"132,343",132343.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),4-person families,margin_of_error,"±1,185",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),45 to 64 years,estimate,"101,369",101369.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),45 to 64 years,margin_of_error,±658,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),5-person families,estimate,"123,440",123440.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),5-person families,margin_of_error,"±1,627",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),6-person families,estimate,"123,254",123254.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),6-person families,margin_of_error,"±2,935",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),65 years and over,estimate,"59,361",59361.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),65 years and over,margin_of_error,±456,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),7-or-more person families,estimate,"123,819",123819.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),7-or-more person families,margin_of_error,"±4,031",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),American Indian and Alaska Native,estimate,"76,593",76593.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),American Indian and Alaska Native,margin_of_error,"±3,753",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Asian,estimate,"114,625",114625.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Asian,margin_of_error,"±2,414",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Black or African American,estimate,"50,704",50704.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Black or African American,margin_of_error,±844,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Families,estimate,"106,018",106018.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Families,margin_of_error,±574,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Female householder,estimate,"44,169",44169.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Female householder,margin_of_error,±512,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),"Female householder, no spouse present",estimate,"53,407",53407.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),"Female householder, no spouse present",margin_of_error,±686,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Hispanic or Latino origin (of any race),estimate,"77,559",77559.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Hispanic or Latino origin (of any race),margin_of_error,±961,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Households,estimate,"83,390",83390.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Households,margin_of_error,±362,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Living alone,estimate,"38,947",38947.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Living alone,estimate,"49,357",49357.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Living alone,margin_of_error,±511,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Living alone,margin_of_error,±627,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Male householder,estimate,"57,086",57086.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Male householder,margin_of_error,±739,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),"Male householder, no spouse present",estimate,"73,407",73407.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),"Male householder, no spouse present",margin_of_error,"±1,019",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Married-couple families,estimate,"127,091",127091.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Married-couple families,margin_of_error,±593,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Native Hawaiian and Other Pacific Islander,estimate,"73,176",73176.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Native Hawaiian and Other Pacific Islander,margin_of_error,"±21,544",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),No earners,estimate,"56,254",56254.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),No earners,margin_of_error,±637,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Nonfamily households,estimate,"50,093",50093.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Nonfamily households,margin_of_error,±384,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Not living alone,estimate,"89,652",89652.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Not living alone,estimate,"99,105",99105.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Not living alone,margin_of_error,"±1,669",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Not living alone,margin_of_error,"±1,923",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Some other race,estimate,"73,989",73989.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Some other race,margin_of_error,"±1,317",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Two or more races,estimate,"79,574",79574.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),Two or more races,margin_of_error,"±1,311",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),White,estimate,"90,723",90723.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),White,margin_of_error,±374,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),"White alone, not Hispanic or Latino",estimate,"91,123",91123.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),"White alone, not Hispanic or Latino",margin_of_error,±395,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With no own children of householder under 18 years,estimate,"106,109",106109.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With no own children of householder under 18 years,margin_of_error,±673,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With own children of householder under 18 years,estimate,"105,863",105863.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With own children of householder under 18 years,margin_of_error,±934,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With own children under 18 years,estimate,"140,450",140450.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With own children under 18 years,estimate,"40,554",40554.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With own children under 18 years,estimate,"62,484",62484.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With own children under 18 years,margin_of_error,±996,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With own children under 18 years,margin_of_error,±621,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Median income (dollars),With own children under 18 years,margin_of_error,"±1,507",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$10,000 to $14,999",estimate,6.3%,6.3,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$10,000 to $14,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$100,000 to $149,999",estimate,11.9%,11.9,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$100,000 to $149,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$15,000 to $24,999",estimate,10.5%,10.5,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$15,000 to $24,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$150,000 to $199,999",estimate,4.4%,4.4,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$150,000 to $199,999",margin_of_error,±0.1,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$200,000 or more",estimate,5.0%,5.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$200,000 or more",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$25,000 to $34,999",estimate,10.0%,10.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$25,000 to $34,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$35,000 to $49,999",estimate,13.3%,13.3,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$35,000 to $49,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$50,000 to $74,999",estimate,17.2%,17.2,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$50,000 to $74,999",margin_of_error,±0.3,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$75,000 to $99,999",estimate,11.7%,11.7,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"$75,000 to $99,999",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Family income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Family income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Household income in the past 12 months,estimate,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Household income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"Less than $10,000",estimate,9.9%,9.9,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,"Less than $10,000",margin_of_error,±0.2,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Mean income (dollars),estimate,"71,668",71668.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Mean income (dollars),margin_of_error,±683,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Median income (dollars),estimate,"50,093",50093.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Median income (dollars),margin_of_error,±384,,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Nonfamily income in the past 12 months,estimate,33.3%,33.3,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Nonfamily income in the past 12 months,margin_of_error,(X),,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Total,estimate,"1,905,471",1905471.0,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Nonfamily households,Total,margin_of_error,"±9,376",,Annual Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,1 earner,estimate,"947,579",947579.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,1 earner,margin_of_error,"±6,903",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,1 worker,estimate,"947,085",947085.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,1 worker,margin_of_error,"±6,912",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,15 to 24 years,estimate,"183,147",183147.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,15 to 24 years,margin_of_error,"±3,295",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,2 earners,estimate,"1,320,209",1320209.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,2 earners,margin_of_error,"±9,467",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"2 workers, both spouses worked",estimate,"985,225",985225.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"2 workers, both spouses worked",margin_of_error,"±9,108",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"2 workers, other",estimate,"335,653",335653.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"2 workers, other",margin_of_error,"±4,717",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,2-person families,estimate,"1,429,988",1429988.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,2-person families,margin_of_error,"±8,145",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,25 to 44 years,estimate,"1,676,493",1676493.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,25 to 44 years,margin_of_error,"±5,338",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,3 or more earners,estimate,"431,124",431124.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,3 or more earners,margin_of_error,"±3,628",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"3 or more workers, both spouses worked",estimate,"311,499",311499.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"3 or more workers, both spouses worked",margin_of_error,"±3,918",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"3 or more workers, other",estimate,"119,731",119731.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"3 or more workers, other",margin_of_error,"±2,594",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,3-person families,estimate,"696,914",696914.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,3-person families,margin_of_error,"±8,131",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,4-person families,estimate,"590,484",590484.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,4-person families,margin_of_error,"±6,286",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,45 to 64 years,estimate,"1,811,228",1811228.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,45 to 64 years,margin_of_error,"±4,840",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,5-person families,estimate,"266,927",266927.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,5-person families,margin_of_error,"±4,167",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,6-person families,estimate,"92,342",92342.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,6-person families,margin_of_error,"±2,923",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,65 years and over,estimate,"1,365,581",1365581.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,65 years and over,margin_of_error,"±5,177",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,7-or-more person families,estimate,"54,323",54323.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,7-or-more person families,margin_of_error,"±2,310",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,All families,estimate,"3,130,978",3130978.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,All families,margin_of_error,"±10,019",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,All households,estimate,"5,036,449",5036449.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,All households,margin_of_error,"±8,009",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,American Indian and Alaska Native,estimate,"81,090",81090.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,American Indian and Alaska Native,estimate,"25,325",25325.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,American Indian and Alaska Native,margin_of_error,"±4,028",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,American Indian and Alaska Native,margin_of_error,"±1,242",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Asian,estimate,"762,007",762007.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Asian,estimate,"277,858",277858.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Asian,margin_of_error,"±3,454",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Asian,margin_of_error,"±2,874",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Black or African American,estimate,"1,723,233",1723233.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Black or African American,estimate,"688,096",688096.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Black or African American,margin_of_error,"±6,190",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Black or African American,margin_of_error,"±3,812",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Families,estimate,"3,130,978",3130978.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Families,margin_of_error,"±10,019",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Female householder,estimate,"1,009,494",1009494.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Female householder,margin_of_error,"±6,848",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"Female householder, no spouse present",estimate,"600,022",600022.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"Female householder, no spouse present",margin_of_error,"±7,240",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Hispanic or Latino origin (of any race),estimate,"2,387,049",2387049.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Hispanic or Latino origin (of any race),estimate,"691,389",691389.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Hispanic or Latino origin (of any race),margin_of_error,±283,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Hispanic or Latino origin (of any race),margin_of_error,"±4,149",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Households,estimate,"5,036,449",5036449.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Households,margin_of_error,"±8,009",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Living alone,estimate,"857,690",857690.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Living alone,estimate,"712,191",712191.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Living alone,margin_of_error,"±6,701",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Living alone,margin_of_error,"±6,903",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Male householder,estimate,"895,977",895977.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Male householder,margin_of_error,"±7,242",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"Male householder, no spouse present",estimate,"248,521",248521.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"Male householder, no spouse present",margin_of_error,"±4,100",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Married-couple families,estimate,"2,282,435",2282435.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Married-couple families,margin_of_error,"±11,482",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Native Hawaiian and Other Pacific Islander,estimate,"5,302",5302.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Native Hawaiian and Other Pacific Islander,estimate,"1,844",1844.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Native Hawaiian and Other Pacific Islander,margin_of_error,±750,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Native Hawaiian and Other Pacific Islander,margin_of_error,±366,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,No earners,estimate,"432,066",432066.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,No earners,margin_of_error,"±3,467",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,No workers,estimate,"431,785",431785.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,No workers,margin_of_error,"±3,450",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Nonfamily households,estimate,"1,905,471",1905471.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Nonfamily households,margin_of_error,"±9,376",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Not living alone,estimate,"151,804",151804.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Not living alone,estimate,"183,786",183786.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Not living alone,margin_of_error,"±2,876",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Not living alone,margin_of_error,"±3,653",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Some other race,estimate,"999,169",999169.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Some other race,estimate,"289,896",289896.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Some other race,margin_of_error,"±13,314",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Some other race,margin_of_error,"±3,903",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Total population,estimate,"12,694,798",12694798.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Total population,margin_of_error,*****,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Two or more races,estimate,"1,381,017",1381017.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Two or more races,estimate,"398,684",398684.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Two or more races,margin_of_error,"±14,114",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,Two or more races,margin_of_error,"±4,860",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,White,estimate,"7,742,980",7742980.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,White,estimate,"3,354,746",3354746.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,White,margin_of_error,"±9,550",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,White,margin_of_error,"±8,343",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"White alone, not Hispanic or Latino",estimate,"7,370,665",7370665.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"White alone, not Hispanic or Latino",estimate,"3,241,186",3241186.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"White alone, not Hispanic or Latino",margin_of_error,"±3,871",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"White alone, not Hispanic or Latino",margin_of_error,"±7,203",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With Social Security income,estimate,"1,472,346",1472346.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With Social Security income,margin_of_error,"±6,604",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With Supplemental Security Income (SSI),estimate,"228,311",228311.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With Supplemental Security Income (SSI),margin_of_error,"±3,756",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With cash public assistance,estimate,"138,520",138520.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With cash public assistance,margin_of_error,"±3,377",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With cash public assistance income or Food Stamps/SNAP,estimate,"748,531",748531.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With cash public assistance income or Food Stamps/SNAP,margin_of_error,"±6,251",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With earnings,estimate,"3,921,681",3921681.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With earnings,margin_of_error,"±8,326",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"With interest, dividends, or net rental income",estimate,"991,574",991574.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,"With interest, dividends, or net rental income",margin_of_error,"±7,207",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With no own children of householder under 18 years,estimate,"1,836,595",1836595.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With no own children of householder under 18 years,margin_of_error,"±8,227",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With other types of income,estimate,"428,219",428219.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With other types of income,margin_of_error,"±4,853",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With own children of householder under 18 years,estimate,"1,294,383",1294383.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With own children of householder under 18 years,margin_of_error,"±8,151",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With own children under 18 years,estimate,"886,993",886993.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With own children under 18 years,estimate,"298,954",298954.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With own children under 18 years,estimate,"108,436",108436.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With own children under 18 years,margin_of_error,"±8,375",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With own children under 18 years,margin_of_error,"±4,432",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With own children under 18 years,margin_of_error,"±2,968",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With retirement income,estimate,"1,204,693",1204693.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With retirement income,margin_of_error,"±8,081",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With self-employment income,estimate,"473,263",473263.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With self-employment income,margin_of_error,"±5,676",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With wages or salary income,estimate,"3,811,998",3811998.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Number,With wages or salary income,margin_of_error,"±8,665",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent,"9th to 12th grade, no diploma",estimate,5.0%,5.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,"9th to 12th grade, no diploma",margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,American Indian or Alaska Native alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,American Indian or Alaska Native alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Asian alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Asian alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Associate's degree,estimate,8.3%,8.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Associate's degree,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree,estimate,22.6%,22.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,16.0%,16.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,37.8%,37.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,44.9%,44.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,44.4%,44.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,35.7%,35.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,30.2%,30.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,41.5%,41.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,42.1%,42.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,25.4%,25.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,18.3%,18.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,67.7%,67.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,22.2%,22.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,14.8%,14.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,27.7%,27.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,18.9%,18.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,estimate,4.5%,4.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±1.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±4.8,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Bachelor's degree or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Black alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Black alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Graduate or professional degree,estimate,15.3%,15.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Graduate or professional degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Graduate or professional degree,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Graduate or professional degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate (includes equivalency),estimate,34.2%,34.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate (includes equivalency),estimate,25.1%,25.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate (includes equivalency),estimate,14.4%,14.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate (includes equivalency),estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate (includes equivalency),margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate (includes equivalency),margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate (includes equivalency),margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate (includes equivalency),margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,90.5%,90.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,94.3%,94.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,91.3%,91.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,89.5%,89.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,88.3%,88.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,94.6%,94.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,95.2%,95.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,89.1%,89.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,71.4%,71.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,91.9%,91.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,81.4%,81.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,66.7%,66.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,80.9%,80.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,estimate,72.0%,72.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±1.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±5.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,High school graduate or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Hispanic or Latino Origin,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Hispanic or Latino Origin,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Less than 9th grade,estimate,4.6%,4.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Less than 9th grade,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Less than high school graduate,estimate,10.7%,10.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Less than high school graduate,estimate,21.6%,21.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Less than high school graduate,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Less than high school graduate,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Less than high school graduate,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Less than high school graduate,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Native Hawaiian and Other Pacific Islander alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Native Hawaiian and Other Pacific Islander alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 18 to 24 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 18 to 24 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 25 to 34 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 25 to 34 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 25 years and over,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 25 years and over,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 25 years and over with earnings,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 25 years and over with earnings,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 35 to 44 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 35 to 44 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 45 to 64 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 45 to 64 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 65 years and over,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Population 65 years and over,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Some college or associate's degree,estimate,39.1%,39.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Some college or associate's degree,estimate,9.9%,9.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Some college or associate's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Some college or associate's degree,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Some college or associate's degree,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Some college or associate's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,"Some college, no degree",estimate,19.2%,19.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,"Some college, no degree",margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Some other race alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Some other race alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Two or more races,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,Two or more races,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,White alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,White alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,"White alone, not Hispanic or Latino",estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent,"White alone, not Hispanic or Latino",margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,1 earner,estimate,30.3%,30.3,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,1 earner,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,1 worker,estimate,30.2%,30.2,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,1 worker,margin_of_error,±0.2,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,15 to 24 years,estimate,3.6%,3.6,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,15 to 24 years,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,2 earners,estimate,42.2%,42.2,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,2 earners,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"2 workers, both spouses worked",estimate,31.5%,31.5,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"2 workers, both spouses worked",margin_of_error,±0.2,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"2 workers, other",estimate,10.7%,10.7,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"2 workers, other",margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,2-person families,estimate,45.7%,45.7,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,2-person families,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,25 to 44 years,estimate,33.3%,33.3,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,25 to 44 years,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,3 or more earners,estimate,13.8%,13.8,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,3 or more earners,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"3 or more workers, both spouses worked",estimate,9.9%,9.9,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"3 or more workers, both spouses worked",margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"3 or more workers, other",estimate,3.8%,3.8,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"3 or more workers, other",margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,3-person families,estimate,22.3%,22.3,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,3-person families,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,4-person families,estimate,18.9%,18.9,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,4-person families,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,45 to 64 years,estimate,36.0%,36.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,45 to 64 years,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,5-person families,estimate,8.5%,8.5,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,5-person families,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,6-person families,estimate,2.9%,2.9,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,6-person families,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,65 years and over,estimate,27.1%,27.1,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,65 years and over,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,7-or-more person families,estimate,1.7%,1.7,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,7-or-more person families,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,All families,estimate,"3,130,978",3130978.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,All families,margin_of_error,"±10,019",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,All households,estimate,"5,036,449",5036449.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,All households,margin_of_error,"±8,009",,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,American Indian and Alaska Native,estimate,0.6%,0.6,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,American Indian and Alaska Native,estimate,0.5%,0.5,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,American Indian and Alaska Native,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,American Indian and Alaska Native,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Asian,estimate,6.0%,6.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Asian,estimate,5.5%,5.5,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Asian,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Asian,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Black or African American,estimate,13.6%,13.6,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Black or African American,estimate,13.7%,13.7,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Black or African American,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Black or African American,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Families,estimate,"3,130,978",3130978.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Families,margin_of_error,"±10,019",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Female householder,estimate,53.0%,53.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Female householder,margin_of_error,±0.3,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"Female householder, no spouse present",estimate,19.2%,19.2,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"Female householder, no spouse present",margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Hispanic or Latino origin (of any race),estimate,18.8%,18.8,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Hispanic or Latino origin (of any race),estimate,13.7%,13.7,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Hispanic or Latino origin (of any race),margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Hispanic or Latino origin (of any race),margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Households,estimate,"5,036,449",5036449.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Households,margin_of_error,"±8,009",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Living alone,estimate,45.0%,45.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Living alone,estimate,37.4%,37.4,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Living alone,margin_of_error,±0.3,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Living alone,margin_of_error,±0.3,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Male householder,estimate,47.0%,47.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Male householder,margin_of_error,±0.3,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"Male householder, no spouse present",estimate,7.9%,7.9,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"Male householder, no spouse present",margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Married-couple families,estimate,72.9%,72.9,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Married-couple families,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Native Hawaiian and Other Pacific Islander,estimate,0.0%,0.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Native Hawaiian and Other Pacific Islander,estimate,0.0%,0.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Native Hawaiian and Other Pacific Islander,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Native Hawaiian and Other Pacific Islander,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,No earners,estimate,13.8%,13.8,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,No earners,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,No workers,estimate,13.8%,13.8,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,No workers,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Nonfamily households,estimate,"1,905,471",1905471.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Nonfamily households,margin_of_error,"±9,376",,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Not living alone,estimate,8.0%,8.0,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Not living alone,estimate,9.6%,9.6,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Not living alone,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Not living alone,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Some other race,estimate,7.9%,7.9,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Some other race,estimate,5.8%,5.8,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Some other race,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Some other race,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Total population,estimate,"12,694,798",12694798.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Total population,margin_of_error,*****,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Two or more races,estimate,10.9%,10.9,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Two or more races,estimate,7.9%,7.9,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Two or more races,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,Two or more races,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,White,estimate,61.0%,61.0,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,White,estimate,66.6%,66.6,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,White,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,White,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"White alone, not Hispanic or Latino",estimate,58.1%,58.1,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"White alone, not Hispanic or Latino",estimate,64.4%,64.4,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"White alone, not Hispanic or Latino",margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"White alone, not Hispanic or Latino",margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With Social Security income,estimate,29.2%,29.2,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With Social Security income,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With Supplemental Security Income (SSI),estimate,4.5%,4.5,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With Supplemental Security Income (SSI),margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With cash public assistance,estimate,2.8%,2.8,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With cash public assistance,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With cash public assistance income or Food Stamps/SNAP,estimate,14.9%,14.9,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With cash public assistance income or Food Stamps/SNAP,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With earnings,estimate,77.9%,77.9,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With earnings,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"With interest, dividends, or net rental income",estimate,19.7%,19.7,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,"With interest, dividends, or net rental income",margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With no own children of householder under 18 years,estimate,58.7%,58.7,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With no own children of householder under 18 years,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With other types of income,estimate,8.5%,8.5,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With other types of income,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With own children of householder under 18 years,estimate,41.3%,41.3,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With own children of householder under 18 years,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With own children under 18 years,estimate,28.3%,28.3,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With own children under 18 years,estimate,9.5%,9.5,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With own children under 18 years,estimate,3.5%,3.5,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With own children under 18 years,margin_of_error,±0.2,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With own children under 18 years,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With own children under 18 years,margin_of_error,±0.1,,Median Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With retirement income,estimate,23.9%,23.9,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With retirement income,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With self-employment income,estimate,9.4%,9.4,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With self-employment income,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With wages or salary income,estimate,75.7%,75.7,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Distribution,With wages or salary income,margin_of_error,±0.1,,Mean Income.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,"9th to 12th grade, no diploma",estimate,4.4%,4.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,"9th to 12th grade, no diploma",margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,American Indian or Alaska Native alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,American Indian or Alaska Native alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Asian alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Asian alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Associate's degree,estimate,9.1%,9.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Associate's degree,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree,estimate,23.0%,23.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,18.6%,18.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,39.2%,39.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,49.2%,49.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,48.5%,48.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,37.5%,37.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,27.8%,27.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,42.5%,42.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,43.1%,43.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,28.4%,28.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,21.3%,21.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,66.5%,66.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,25.6%,25.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,17.0%,17.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,29.9%,29.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,21.2%,21.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,estimate,4.9%,4.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±2.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.7,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±6.8,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.7,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Bachelor's degree or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Black alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Black alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Graduate or professional degree,estimate,16.3%,16.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Graduate or professional degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Graduate or professional degree,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Graduate or professional degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate (includes equivalency),estimate,30.7%,30.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate (includes equivalency),estimate,23.7%,23.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate (includes equivalency),estimate,16.8%,16.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate (includes equivalency),estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate (includes equivalency),margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate (includes equivalency),margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate (includes equivalency),margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate (includes equivalency),margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,91.2%,91.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,95.3%,95.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,92.4%,92.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,90.5%,90.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,88.4%,88.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,95.1%,95.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,95.6%,95.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,90.5%,90.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,71.8%,71.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,90.8%,90.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,89.0%,89.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,68.5%,68.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,82.2%,82.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,estimate,73.6%,73.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±2.0,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±3.9,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,High school graduate or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Hispanic or Latino Origin,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Hispanic or Latino Origin,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Less than 9th grade,estimate,4.4%,4.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Less than 9th grade,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Less than high school graduate,estimate,9.4%,9.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Less than high school graduate,estimate,24.5%,24.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Less than high school graduate,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Less than high school graduate,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Less than high school graduate,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Less than high school graduate,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Native Hawaiian and Other Pacific Islander alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Native Hawaiian and Other Pacific Islander alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 18 to 24 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 18 to 24 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 25 to 34 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 25 to 34 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 25 years and over,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 25 years and over,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 25 years and over with earnings,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 25 years and over with earnings,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 35 to 44 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 35 to 44 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 45 to 64 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 45 to 64 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 65 years and over,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Population 65 years and over,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Some college or associate's degree,estimate,41.3%,41.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Some college or associate's degree,estimate,11.9%,11.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Some college or associate's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Some college or associate's degree,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Some college or associate's degree,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Some college or associate's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,"Some college, no degree",estimate,19.2%,19.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,"Some college, no degree",margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Some other race alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Some other race alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Two or more races,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,Two or more races,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,White alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,White alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,"White alone, not Hispanic or Latino",estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Female,"White alone, not Hispanic or Latino",margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,"9th to 12th grade, no diploma",estimate,5.6%,5.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,"9th to 12th grade, no diploma",margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,American Indian or Alaska Native alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,American Indian or Alaska Native alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Asian alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Asian alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Associate's degree,estimate,7.5%,7.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Associate's degree,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree,estimate,22.2%,22.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,13.6%,13.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,36.4%,36.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,40.7%,40.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,40.4%,40.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,33.9%,33.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,33.1%,33.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,40.5%,40.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,41.1%,41.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,21.9%,21.9,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,15.5%,15.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,69.1%,69.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,18.8%,18.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,12.8%,12.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,25.5%,25.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,16.8%,16.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,estimate,4.1%,4.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.7,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±1.8,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.7,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±6.8,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Bachelor's degree or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Black alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Black alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Graduate or professional degree,estimate,14.2%,14.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Graduate or professional degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Graduate or professional degree,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Graduate or professional degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate (includes equivalency),estimate,37.4%,37.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate (includes equivalency),estimate,26.6%,26.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate (includes equivalency),estimate,12.1%,12.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate (includes equivalency),estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate (includes equivalency),margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate (includes equivalency),margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate (includes equivalency),margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate (includes equivalency),margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,89.7%,89.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,93.3%,93.3,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,90.1%,90.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,88.4%,88.4,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,88.0%,88.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,94.2%,94.2,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,94.7%,94.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,87.5%,87.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,71.0%,71.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,93.1%,93.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,73.6%,73.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,65.1%,65.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,79.6%,79.6,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,estimate,70.5%,70.5,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±2.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.4,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±10.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.8,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,High school graduate or higher,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Hispanic or Latino Origin,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Hispanic or Latino Origin,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Less than 9th grade,estimate,4.8%,4.8,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Less than 9th grade,margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Less than high school graduate,estimate,12.0%,12.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Less than high school graduate,estimate,19.0%,19.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Less than high school graduate,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Less than high school graduate,margin_of_error,±0.3,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Less than high school graduate,margin_of_error,±0.6,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Less than high school graduate,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Native Hawaiian and Other Pacific Islander alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Native Hawaiian and Other Pacific Islander alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 18 to 24 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 18 to 24 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 25 to 34 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 25 to 34 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 25 years and over,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 25 years and over,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 25 years and over with earnings,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 25 years and over with earnings,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 35 to 44 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 35 to 44 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 45 to 64 years,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 45 to 64 years,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 65 years and over,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Population 65 years and over,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Some college or associate's degree,estimate,37.0%,37.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Some college or associate's degree,estimate,7.7%,7.7,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Some college or associate's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Some college or associate's degree,margin_of_error,±0.5,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Some college or associate's degree,margin_of_error,±0.2,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Some college or associate's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,"Some college, no degree",estimate,19.1%,19.1,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,"Some college, no degree",margin_of_error,±0.1,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Some other race alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Some other race alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Two or more races,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,Two or more races,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,White alone,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,White alone,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,"White alone, not Hispanic or Latino",estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Percent Male,"White alone, not Hispanic or Latino",margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,"9th to 12th grade, no diploma",estimate,"436,721",436721.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,"9th to 12th grade, no diploma",margin_of_error,"±6,149",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,American Indian or Alaska Native alone,estimate,"51,344",51344.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,American Indian or Alaska Native alone,margin_of_error,"±2,519",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Asian alone,estimate,"545,763",545763.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Asian alone,margin_of_error,"±2,126",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Associate's degree,estimate,"730,623",730623.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Associate's degree,margin_of_error,"±6,286",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree,estimate,"1,981,080",1981080.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree,estimate,"73,326",73326.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree,margin_of_error,"±11,652",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree,margin_of_error,±425,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"185,039",185039.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"3,318,149",3318149.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"775,850",775850.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"750,236",750236.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"1,141,236",1141236.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"650,827",650827.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"2,346,000",2346000.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"2,296,347",2296347.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"292,096",292096.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"9,375",9375.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"369,629",369629.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,813,813.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"91,103",91103.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"209,133",209133.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,"263,792",263792.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±3,662",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±18,678",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±6,093",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±6,080",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±9,142",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±5,789",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±13,469",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±12,498",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±5,306",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,±797,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±3,361",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,±165,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±2,651",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±4,538",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,"±5,187",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Bachelor's degree or higher,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Black alone,estimate,"1,148,922",1148922.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Black alone,margin_of_error,"±3,531",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Graduate or professional degree,estimate,"1,337,069",1337069.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Graduate or professional degree,estimate,"91,623",91623.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Graduate or professional degree,margin_of_error,"±12,400",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Graduate or professional degree,margin_of_error,±570,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate (includes equivalency),estimate,"394,338",394338.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate (includes equivalency),estimate,"2,201,051",2201051.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate (includes equivalency),estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate (includes equivalency),estimate,"40,965",40965.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate (includes equivalency),margin_of_error,"±3,958",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate (includes equivalency),margin_of_error,"±16,341",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate (includes equivalency),margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate (includes equivalency),margin_of_error,±218,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"7,931,250",7931250.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"1,628,447",1628447.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"1,540,287",1540287.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"2,859,504",2859504.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"1,903,012",1903012.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"5,344,959",5344959.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"5,186,513",5186513.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"1,024,168",1024168.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"36,642",36642.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"501,527",501527.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"2,975",2975.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"410,637",410637.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"610,342",610342.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,estimate,"1,003,072",1003072.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±8,788",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±2,898",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±3,202",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±5,835",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±3,968",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±6,496",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±5,133",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±4,283",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±2,037",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±2,717",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,±418,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±5,930",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±7,126",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,High school graduate or higher,margin_of_error,"±5,030",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Hispanic or Latino Origin,estimate,"1,393,421",1393421.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Hispanic or Latino Origin,margin_of_error,±547,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Less than 9th grade,estimate,"399,033",399033.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Less than 9th grade,margin_of_error,"±5,835",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Less than high school graduate,estimate,"123,861",123861.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Less than high school graduate,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Less than high school graduate,estimate,"34,655",34655.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Less than high school graduate,margin_of_error,"±2,724",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Less than high school graduate,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Less than high school graduate,margin_of_error,±426,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Native Hawaiian and Other Pacific Islander alone,estimate,"3,656",3656.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Native Hawaiian and Other Pacific Islander alone,margin_of_error,±526,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 18 to 24 years,estimate,"1,154,455",1154455.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 18 to 24 years,margin_of_error,"±1,041",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 25 to 34 years,estimate,"1,726,336",1726336.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 25 to 34 years,margin_of_error,±924,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 25 years and over,estimate,"8,767,004",8767004.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 25 years and over,margin_of_error,"±1,115",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 25 years and over with earnings,estimate,"55,582",55582.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 25 years and over with earnings,margin_of_error,±248,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 35 to 44 years,estimate,"1,687,923",1687923.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 35 to 44 years,margin_of_error,±909,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 45 to 64 years,estimate,"3,196,531",3196531.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 45 to 64 years,margin_of_error,±916,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 65 years and over,estimate,"2,156,214",2156214.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Population 65 years and over,margin_of_error,±638,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Some college or associate's degree,estimate,"451,217",451217.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Some college or associate's degree,estimate,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Some college or associate's degree,estimate,"47,813",47813.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Some college or associate's degree,margin_of_error,"±4,522",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Some college or associate's degree,margin_of_error,(X),,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Some college or associate's degree,margin_of_error,±261,,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,"Some college, no degree",estimate,"1,681,427",1681427.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,"Some college, no degree",margin_of_error,"±8,793",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Some other race alone,estimate,"615,227",615227.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Some other race alone,margin_of_error,"±8,069",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Two or more races,estimate,"754,610",754610.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,Two or more races,margin_of_error,"±8,167",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,White alone,estimate,"5,647,482",5647482.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,White alone,margin_of_error,"±5,536",,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,"White alone, not Hispanic or Latino",estimate,"5,449,283",5449283.0,Education Info.xlsx
+2024,Illinois,ACSST5Y2024,Total,"White alone, not Hispanic or Latino",margin_of_error,"±2,396",,Education Info.xlsx
